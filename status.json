@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T02:29:50+00:00",
+ "updated": "2026-11-29T03:29:47+00:00",
  "mode": "PAPER",
  "settings": {
   "stop_loss": 5,
@@ -7,7 +7,7 @@
   "per_trade": 10,
   "max_trades": 5
  },
- "equity": 94711.18,
+ "equity": 94640.39,
  "last_equity": 94981.60367884478,
  "cash": 47095.7,
  "market_open": false,
@@ -16,19 +16,19 @@
    "symbol": "BCHUSD",
    "qty": 45.53461278,
    "entry": 204.118154052,
-   "price": 213.562,
-   "value": 9724.462975,
-   "pl": 430.021869,
-   "pct": 4.627
+   "price": 211.84,
+   "value": 9646.052371,
+   "pl": 351.611265,
+   "pct": 3.7830000000000004
   },
   {
    "symbol": "ETHUSD",
    "qty": 5.669331083,
    "entry": 1671.948230095,
-   "price": 1642.869,
-   "value": 9313.968287,
-   "pl": -164.859783,
-   "pct": -1.7389999999999999
+   "price": 1644.213,
+   "value": 9321.587868,
+   "pl": -157.240202,
+   "pct": -1.659
   },
   {
    "symbol": "GRTUSD",
@@ -370,6 +370,14 @@
  },
  "log": [
   {
+   "t": "2026-11-29T03:29:47+00:00",
+   "msg": "Holding 5 trades (max 5). Watching them."
+  },
+  {
+   "t": "2026-11-29T03:29:46+00:00",
+   "msg": "\u2014 Account $94,640.39 (-0.36% today) | stock market closed"
+  },
+  {
    "t": "2026-11-29T02:29:50+00:00",
    "msg": "Holding 5 trades (max 5). Watching them."
   },
@@ -680,14 +688,6 @@
   {
    "t": "2026-11-27T12:40:06+00:00",
    "msg": "\u2014 Account $95,923.54 (+0.63% today) | stock market closed"
-  },
-  {
-   "t": "2026-11-27T11:33:10+00:00",
-   "msg": "Holding 5 trades (max 5). Watching them."
-  },
-  {
-   "t": "2026-11-27T11:33:09+00:00",
-   "msg": "\u2014 Account $96,048.27 (+0.76% today) | stock market closed"
   }
  ]
 }
