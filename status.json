@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T06:49:12+00:00",
+ "updated": "2026-11-30T08:30:41+00:00",
  "mode": "PAPER",
  "settings": {
   "stop_loss": 5,
@@ -7,7 +7,7 @@
   "per_trade": 10,
   "max_trades": 5
  },
- "equity": 94786.78,
+ "equity": 94839.08,
  "last_equity": 94981.60367884478,
  "cash": 47095.7,
  "market_open": false,
@@ -16,37 +16,37 @@
    "symbol": "BCHUSD",
    "qty": 45.53461278,
    "entry": 204.118154052,
-   "price": 210.508,
-   "value": 9585.400267,
-   "pl": 290.959161,
-   "pct": 3.1300000000000003
+   "price": 210.6,
+   "value": 9589.589451,
+   "pl": 295.148345,
+   "pct": 3.1759999999999997
   },
   {
    "symbol": "ETHUSD",
    "qty": 5.669331083,
    "entry": 1671.948230095,
-   "price": 1670.92,
-   "value": 9472.998693,
-   "pl": -5.829377,
-   "pct": -0.061
+   "price": 1657.749,
+   "value": 9398.327934,
+   "pl": -80.500136,
+   "pct": -0.849
   },
   {
    "symbol": "GRTUSD",
    "qty": 586688.500266873,
    "entry": 0.016191703,
-   "price": 0.01614,
-   "value": 9469.152394,
-   "pl": -30.333556,
-   "pct": -0.319
+   "price": 0.0163489,
+   "value": 9591.711622,
+   "pl": 92.225672,
+   "pct": 0.971
   },
   {
    "symbol": "LTCUSD",
    "qty": 218.168507671,
    "entry": 42.785255667,
-   "price": 43.439004,
-   "value": 9477.022677,
-   "pl": 142.627298,
-   "pct": 1.528
+   "price": 43.44,
+   "value": 9477.239973,
+   "pl": 142.844594,
+   "pct": 1.53
   }
  ],
  "trade_count": 94,
@@ -370,6 +370,14 @@
  },
  "log": [
   {
+   "t": "2026-11-30T08:30:41+00:00",
+   "msg": "Holding 5 trades (max 5). Watching them."
+  },
+  {
+   "t": "2026-11-30T08:30:40+00:00",
+   "msg": "\u2014 Account $94,839.08 (-0.15% today) | stock market closed"
+  },
+  {
    "t": "2026-11-30T06:49:12+00:00",
    "msg": "Holding 5 trades (max 5). Watching them."
   },
@@ -680,14 +688,6 @@
   {
    "t": "2026-11-28T17:19:25+00:00",
    "msg": "\u2014 Account $94,779.34 (-0.21% today) | stock market closed"
-  },
-  {
-   "t": "2026-11-28T16:23:35+00:00",
-   "msg": "Holding 5 trades (max 5). Watching them."
-  },
-  {
-   "t": "2026-11-28T16:23:35+00:00",
-   "msg": "\u2014 Account $94,708.27 (-0.29% today) | stock market closed"
   }
  ]
 }
