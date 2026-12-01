@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T07:41:15+00:00",
+ "updated": "2026-12-01T10:20:59+00:00",
  "mode": "PAPER",
  "settings": {
   "stop_loss": 5,
@@ -7,8 +7,8 @@
   "per_trade": 10,
   "max_trades": 5
  },
- "equity": 95088.45,
- "last_equity": 94981.60367884478,
+ "equity": 95098.81,
+ "last_equity": 95221.21878710495,
  "cash": 47219.39,
  "market_open": false,
  "positions": [
@@ -16,19 +16,19 @@
    "symbol": "BCHUSD",
    "qty": 45.53461278,
    "entry": 204.118154052,
-   "price": 215.788,
-   "value": 9825.823023,
-   "pl": 531.381917,
-   "pct": 5.717
+   "price": 215.4,
+   "value": 9808.155593,
+   "pl": 513.714487,
+   "pct": 5.527
   },
   {
    "symbol": "ETHUSD",
    "qty": 5.669331083,
    "entry": 1671.948230095,
-   "price": 1701.24,
-   "value": 9644.892812,
-   "pl": 166.064742,
-   "pct": 1.752
+   "price": 1706.184,
+   "value": 9672.921985,
+   "pl": 194.093915,
+   "pct": 2.048
   },
   {
    "symbol": "GRTUSD",
@@ -56,7 +56,7 @@
    "side": "buy",
    "qty": 177115.71355388,
    "price": 0.052386135,
-   "t": "2026-12-01T07:41:15.209813472Z"
+   "t": "2026-12-01T07:41:15.209813Z"
   },
   {
    "symbol": "LTC/USD",
@@ -377,6 +377,14 @@
  },
  "log": [
   {
+   "t": "2026-12-01T10:20:59+00:00",
+   "msg": "Holding 5 trades (max 5). Watching them."
+  },
+  {
+   "t": "2026-12-01T10:20:59+00:00",
+   "msg": "\u2014 Account $95,098.81 (-0.13% today) | stock market closed"
+  },
+  {
    "t": "2026-12-01T07:41:15+00:00",
    "msg": "\ud83d\uded2 BOUGHT SKY/USD (~$9,466) - up 3.5% today at $0.05161"
   },
@@ -687,14 +695,6 @@
   {
    "t": "2026-11-29T11:38:18+00:00",
    "msg": "\u2014 Account $93,991.11 (-1.04% today) | stock market closed"
-  },
-  {
-   "t": "2026-11-29T10:41:51+00:00",
-   "msg": "Holding 5 trades (max 5). Watching them."
-  },
-  {
-   "t": "2026-11-29T10:41:50+00:00",
-   "msg": "\u2014 Account $93,879.55 (-1.16% today) | stock market closed"
   }
  ]
 }
