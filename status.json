@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T07:16:29+00:00",
+ "updated": "2026-12-02T09:56:26+00:00",
  "mode": "PAPER",
  "settings": {
   "stop_loss": 5,
@@ -7,8 +7,8 @@
   "per_trade": 10,
   "max_trades": 5
  },
- "equity": 94750.14,
- "last_equity": 95221.21878710495,
+ "equity": 94609.51,
+ "last_equity": 94784.9021441296,
  "cash": 47219.39,
  "market_open": false,
  "positions": [
@@ -16,19 +16,19 @@
    "symbol": "BCHUSD",
    "qty": 45.53461278,
    "entry": 204.118154052,
-   "price": 211.8,
-   "value": 9644.230987,
-   "pl": 349.789881,
-   "pct": 3.763
+   "price": 211.5,
+   "value": 9630.570603,
+   "pl": 336.129497,
+   "pct": 3.6159999999999997
   },
   {
    "symbol": "ETHUSD",
    "qty": 5.669331083,
    "entry": 1671.948230095,
-   "price": 1662.0,
-   "value": 9422.42826,
-   "pl": -56.39981,
-   "pct": -0.5950000000000001
+   "price": 1667.797,
+   "value": 9455.293372,
+   "pl": -23.534698,
+   "pct": -0.248
   },
   {
    "symbol": "GRTUSD",
@@ -42,11 +42,11 @@
   {
    "symbol": "SKYUSD",
    "qty": 176726.058984061,
-   "entry": 0.052386135,
-   "price": 0.051978,
-   "value": 9185.867094,
-   "pl": -72.12809,
-   "pct": -0.779
+   "entry": 0.052386149,
+   "price": 0.0510736,
+   "value": 9026.036046,
+   "pl": -231.961612,
+   "pct": -2.506
   }
  ],
  "trade_count": 96,
@@ -377,6 +377,14 @@
  },
  "log": [
   {
+   "t": "2026-12-02T09:56:26+00:00",
+   "msg": "Holding 5 trades (max 5). Watching them."
+  },
+  {
+   "t": "2026-12-02T09:56:26+00:00",
+   "msg": "\u2014 Account $94,609.51 (-0.19% today) | stock market closed"
+  },
+  {
    "t": "2026-12-02T07:16:29+00:00",
    "msg": "Holding 5 trades (max 5). Watching them."
   },
@@ -687,14 +695,6 @@
   {
    "t": "2026-11-29T21:40:29+00:00",
    "msg": "\u2014 Account $94,794.78 (-0.20% today) | stock market closed"
-  },
-  {
-   "t": "2026-11-29T20:52:24+00:00",
-   "msg": "Holding 5 trades (max 5). Watching them."
-  },
-  {
-   "t": "2026-11-29T20:52:24+00:00",
-   "msg": "\u2014 Account $95,181.22 (+0.21% today) | stock market closed"
   }
  ]
 }
