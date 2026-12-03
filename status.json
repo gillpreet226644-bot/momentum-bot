@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T07:58:16+00:00",
+ "updated": "2026-12-03T10:44:28+00:00",
  "mode": "PAPER",
  "settings": {
   "stop_loss": 5,
@@ -7,8 +7,8 @@
   "per_trade": 10,
   "max_trades": 5
  },
- "equity": 93236.62,
- "last_equity": 94784.9021441296,
+ "equity": 93053.8,
+ "last_equity": 94455.74651115632,
  "cash": 56110.46,
  "market_open": false,
  "positions": [
@@ -16,10 +16,10 @@
    "symbol": "BCHUSD",
    "qty": 45.53461278,
    "entry": 204.118154052,
-   "price": 201.915,
-   "value": 9194.121339,
-   "pl": -100.319767,
-   "pct": -1.079
+   "price": 197.9,
+   "value": 9011.299869,
+   "pl": -283.141237,
+   "pct": -3.0460000000000003
   },
   {
    "symbol": "GRTUSD",
@@ -47,7 +47,7 @@
    "side": "sell",
    "qty": 5.669331083,
    "price": 1571.732590414,
-   "t": "2026-12-03T07:58:15.924151416Z"
+   "t": "2026-12-03T07:58:15.924151Z"
   },
   {
    "symbol": "SKY/USD",
@@ -375,6 +375,14 @@
  },
  "log": [
   {
+   "t": "2026-12-03T10:44:28+00:00",
+   "msg": "No good movers right now. Waiting."
+  },
+  {
+   "t": "2026-12-03T10:44:27+00:00",
+   "msg": "\u2014 Account $93,053.80 (-1.48% today) | stock market closed"
+  },
+  {
    "t": "2026-12-03T07:58:16+00:00",
    "msg": "No good movers right now. Waiting."
   },
@@ -684,14 +692,6 @@
   },
   {
    "t": "2026-11-30T11:12:26+00:00",
-   "msg": "Holding 5 trades (max 5). Watching them."
-  },
-  {
-   "t": "2026-11-30T11:12:25+00:00",
-   "msg": "\u2014 Account $94,774.77 (-0.22% today) | stock market closed"
-  },
-  {
-   "t": "2026-11-30T09:56:03+00:00",
    "msg": "Holding 5 trades (max 5). Watching them."
   }
  ]
