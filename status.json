@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T13:05:38+00:00",
+ "updated": "2026-12-03T15:40:04+00:00",
  "mode": "PAPER",
  "settings": {
   "stop_loss": 5,
@@ -7,36 +7,33 @@
   "per_trade": 10,
   "max_trades": 5
  },
- "equity": 92379.93,
+ "equity": 91841.23,
  "last_equity": 94455.74651115632,
- "cash": 73712.7,
- "market_open": false,
- "positions": [
-  {
-   "symbol": "SKYUSD",
-   "qty": 176726.058984061,
-   "entry": 0.052386149,
-   "price": 0.0508172,
-   "value": 8980.723485,
-   "pl": -277.274173,
-   "pct": -2.995
-  }
- ],
- "trade_count": 99,
+ "cash": 82154.72,
+ "market_open": true,
+ "positions": [],
+ "trade_count": 100,
  "orders": [
+  {
+   "symbol": "SKY/USD",
+   "side": "sell",
+   "qty": 176726.058984061,
+   "price": 0.047874277,
+   "t": "2026-12-03T15:40:04.191100352Z"
+  },
   {
    "symbol": "GRT/USD",
    "side": "sell",
    "qty": 586688.500266873,
    "price": 0.014711868,
-   "t": "2026-12-03T13:05:37.260305853Z"
+   "t": "2026-12-03T13:05:37.260306Z"
   },
   {
    "symbol": "BCH/USD",
    "side": "sell",
    "qty": 45.53461278,
    "price": 197.70569256,
-   "t": "2026-12-03T13:05:36.709921285Z"
+   "t": "2026-12-03T13:05:36.709921Z"
   },
   {
    "symbol": "ETH/USD",
@@ -296,17 +293,17 @@
    "qty": 2.0,
    "price": 657.31,
    "t": "2026-11-18T17:04:11.340559Z"
-  },
-  {
-   "symbol": "QQQ",
-   "side": "buy",
-   "qty": 10.0,
-   "price": 657.403,
-   "t": "2026-11-18T17:04:07.459907Z"
   }
  ],
  "history": [],
  "closed": [
+  {
+   "symbol": "SKYUSD",
+   "pl": -900.62,
+   "pct": -9.73,
+   "reason": "stop-loss",
+   "t": "2026-12-03T15:40:04+00:00"
+  },
   {
    "symbol": "GRTUSD",
    "pl": -652.22,
@@ -365,11 +362,23 @@
   }
  ],
  "totals": {
-  "closed": 8,
+  "closed": 9,
   "wins": 0,
-  "realized": -4558.4
+  "realized": -5459.02
  },
  "log": [
+  {
+   "t": "2026-12-03T15:40:04+00:00",
+   "msg": "No good movers right now. Waiting."
+  },
+  {
+   "t": "2026-12-03T15:40:04+00:00",
+   "msg": "\ud83d\udcb0 SOLD SKYUSD - stop-loss (-9.7%), profit/loss $-900.62"
+  },
+  {
+   "t": "2026-12-03T15:40:03+00:00",
+   "msg": "\u2014 Account $91,756.59 (-2.86% today) | stock market OPEN"
+  },
   {
    "t": "2026-12-03T13:05:38+00:00",
    "msg": "No good movers right now. Waiting."
@@ -677,18 +686,6 @@
   {
    "t": "2026-11-30T16:11:59+00:00",
    "msg": "\u2014 Account $94,470.05 (-0.54% today) | stock market OPEN"
-  },
-  {
-   "t": "2026-11-30T15:02:17+00:00",
-   "msg": "Holding 5 trades (max 5). Watching them."
-  },
-  {
-   "t": "2026-11-30T15:02:16+00:00",
-   "msg": "\u2014 Account $94,529.30 (-0.48% today) | stock market OPEN"
-  },
-  {
-   "t": "2026-11-30T13:55:04+00:00",
-   "msg": "Holding 5 trades (max 5). Watching them."
   }
  ]
 }
