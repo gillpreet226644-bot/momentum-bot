@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T10:44:28+00:00",
+ "updated": "2026-12-03T13:05:38+00:00",
  "mode": "PAPER",
  "settings": {
   "stop_loss": 5,
@@ -7,29 +7,11 @@
   "per_trade": 10,
   "max_trades": 5
  },
- "equity": 93053.8,
+ "equity": 92379.93,
  "last_equity": 94455.74651115632,
- "cash": 56110.46,
+ "cash": 73712.7,
  "market_open": false,
  "positions": [
-  {
-   "symbol": "BCHUSD",
-   "qty": 45.53461278,
-   "entry": 204.118154052,
-   "price": 197.9,
-   "value": 9011.299869,
-   "pl": -283.141237,
-   "pct": -3.0460000000000003
-  },
-  {
-   "symbol": "GRTUSD",
-   "qty": 586688.500266873,
-   "entry": 0.016191703,
-   "price": 0.0157917,
-   "value": 9264.80879,
-   "pl": -234.67716,
-   "pct": -2.4699999999999998
-  },
   {
    "symbol": "SKYUSD",
    "qty": 176726.058984061,
@@ -40,8 +22,22 @@
    "pct": -2.995
   }
  ],
- "trade_count": 97,
+ "trade_count": 99,
  "orders": [
+  {
+   "symbol": "GRT/USD",
+   "side": "sell",
+   "qty": 586688.500266873,
+   "price": 0.014711868,
+   "t": "2026-12-03T13:05:37.260305853Z"
+  },
+  {
+   "symbol": "BCH/USD",
+   "side": "sell",
+   "qty": 45.53461278,
+   "price": 197.70569256,
+   "t": "2026-12-03T13:05:36.709921285Z"
+  },
   {
    "symbol": "ETH/USD",
    "side": "sell",
@@ -307,24 +303,24 @@
    "qty": 10.0,
    "price": 657.403,
    "t": "2026-11-18T17:04:07.459907Z"
-  },
-  {
-   "symbol": "MSFT",
-   "side": "buy",
-   "qty": 13.0,
-   "price": 503.05,
-   "t": "2026-11-18T16:59:36.957308Z"
-  },
-  {
-   "symbol": "MSFT",
-   "side": "sell",
-   "qty": 6.0,
-   "price": 505.436667,
-   "t": "2026-11-18T18:04:13.665442Z"
   }
  ],
  "history": [],
  "closed": [
+  {
+   "symbol": "GRTUSD",
+   "pl": -652.22,
+   "pct": -6.87,
+   "reason": "stop-loss",
+   "t": "2026-12-03T13:05:36+00:00"
+  },
+  {
+   "symbol": "BCHUSD",
+   "pl": -465.28,
+   "pct": -5.01,
+   "reason": "stop-loss",
+   "t": "2026-12-03T13:05:36+00:00"
+  },
   {
    "symbol": "ETHUSD",
    "pl": -551.47,
@@ -369,11 +365,27 @@
   }
  ],
  "totals": {
-  "closed": 6,
+  "closed": 8,
   "wins": 0,
-  "realized": -3440.9
+  "realized": -4558.4
  },
  "log": [
+  {
+   "t": "2026-12-03T13:05:38+00:00",
+   "msg": "No good movers right now. Waiting."
+  },
+  {
+   "t": "2026-12-03T13:05:36+00:00",
+   "msg": "\ud83d\udcb0 SOLD GRTUSD - stop-loss (-6.9%), profit/loss $-652.22"
+  },
+  {
+   "t": "2026-12-03T13:05:36+00:00",
+   "msg": "\ud83d\udcb0 SOLD BCHUSD - stop-loss (-5.0%), profit/loss $-465.28"
+  },
+  {
+   "t": "2026-12-03T13:05:36+00:00",
+   "msg": "\u2014 Account $92,454.12 (-2.12% today) | stock market closed"
+  },
   {
    "t": "2026-12-03T10:44:28+00:00",
    "msg": "No good movers right now. Waiting."
@@ -676,22 +688,6 @@
   },
   {
    "t": "2026-11-30T13:55:04+00:00",
-   "msg": "Holding 5 trades (max 5). Watching them."
-  },
-  {
-   "t": "2026-11-30T13:55:03+00:00",
-   "msg": "\u2014 Account $94,604.03 (-0.40% today) | stock market closed"
-  },
-  {
-   "t": "2026-11-30T12:26:39+00:00",
-   "msg": "Holding 5 trades (max 5). Watching them."
-  },
-  {
-   "t": "2026-11-30T12:26:38+00:00",
-   "msg": "\u2014 Account $94,621.97 (-0.38% today) | stock market closed"
-  },
-  {
-   "t": "2026-11-30T11:12:26+00:00",
    "msg": "Holding 5 trades (max 5). Watching them."
   }
  ]
