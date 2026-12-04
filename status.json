@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T22:41:29+00:00",
+ "updated": "2026-12-04T23:41:11+00:00",
  "mode": "PAPER",
  "settings": {
   "stop_loss": 5,
@@ -7,32 +7,30 @@
   "per_trade": 10,
   "max_trades": 5
  },
- "equity": 91105.99,
+ "equity": 89934.55,
  "last_equity": 91664.6016150978,
- "cash": 63368.52,
+ "cash": 71238.87,
  "market_open": false,
  "positions": [
-  {
-   "symbol": "ARBUSD",
-   "qty": 74978.229950979,
-   "entry": 0.120036,
-   "price": 0.1199,
-   "value": 8989.889771,
-   "pl": -10.197039,
-   "pct": -0.11299999999999999
-  },
   {
    "symbol": "PAXGUSD",
    "qty": 2.391413683,
    "entry": 3758.7,
-   "price": 3789.0,
-   "value": 9061.066445,
-   "pl": 72.459835,
-   "pct": 0.8059999999999999
+   "price": 3767.3,
+   "value": 9009.172768,
+   "pl": 20.566158,
+   "pct": 0.22899999999999998
   }
  ],
- "trade_count": 104,
+ "trade_count": 105,
  "orders": [
+  {
+   "symbol": "ARB/USD",
+   "side": "sell",
+   "qty": 74978.229950979,
+   "price": 0.1052,
+   "t": "2026-12-04T23:41:11.229426203Z"
+  },
   {
    "symbol": "BAT/USD",
    "side": "sell",
@@ -305,17 +303,17 @@
    "qty": 24.0,
    "price": 267.32,
    "t": "2026-11-18T18:25:42.249996Z"
-  },
-  {
-   "symbol": "AMZN",
-   "side": "buy",
-   "qty": 12.0,
-   "price": 267.316667,
-   "t": "2026-11-18T18:25:43.003691Z"
   }
  ],
  "history": [],
  "closed": [
+  {
+   "symbol": "ARBUSD",
+   "pl": -1613.07,
+   "pct": -17.92,
+   "reason": "stop-loss",
+   "t": "2026-12-04T23:41:11+00:00"
+  },
   {
    "symbol": "BATUSD",
    "pl": -481.26,
@@ -388,11 +386,23 @@
   }
  ],
  "totals": {
-  "closed": 10,
+  "closed": 11,
   "wins": 0,
-  "realized": -5940.28
+  "realized": -7553.35
  },
  "log": [
+  {
+   "t": "2026-12-04T23:41:11+00:00",
+   "msg": "No good movers right now. Waiting."
+  },
+  {
+   "t": "2026-12-04T23:41:11+00:00",
+   "msg": "\ud83d\udcb0 SOLD ARBUSD - stop-loss (-17.9%), profit/loss $-1,613.07"
+  },
+  {
+   "t": "2026-12-04T23:41:11+00:00",
+   "msg": "\u2014 Account $89,451.22 (-2.41% today) | stock market closed"
+  },
   {
    "t": "2026-12-04T22:41:29+00:00",
    "msg": "No good movers right now. Waiting."
@@ -700,18 +710,6 @@
   {
    "t": "2026-12-02T14:38:18+00:00",
    "msg": "Holding 5 trades (max 5). Watching them."
-  },
-  {
-   "t": "2026-12-02T14:38:17+00:00",
-   "msg": "\u2014 Account $94,718.78 (-0.07% today) | stock market OPEN"
-  },
-  {
-   "t": "2026-12-02T12:11:36+00:00",
-   "msg": "Holding 5 trades (max 5). Watching them."
-  },
-  {
-   "t": "2026-12-02T12:11:36+00:00",
-   "msg": "\u2014 Account $94,680.85 (-0.11% today) | stock market closed"
   }
  ]
 }
