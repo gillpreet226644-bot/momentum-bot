@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T17:46:43+00:00",
+ "updated": "2026-12-04T18:46:39+00:00",
  "mode": "PAPER",
  "settings": {
   "stop_loss": 5,
@@ -7,7 +7,7 @@
   "per_trade": 10,
   "max_trades": 5
  },
- "equity": 91268.18,
+ "equity": 91149.55,
  "last_equity": 91664.6016150978,
  "cash": 63368.52,
  "market_open": true,
@@ -16,19 +16,19 @@
    "symbol": "ARBUSD",
    "qty": 74978.229950979,
    "entry": 0.120036,
-   "price": 0.12317,
-   "value": 9235.068583,
-   "pl": 234.981773,
-   "pct": 2.611
+   "price": 0.121516,
+   "value": 9111.054591,
+   "pl": 110.967781,
+   "pct": 1.233
   },
   {
    "symbol": "PAXGUSD",
    "qty": 2.391413683,
    "entry": 3758.7,
-   "price": 3754.3,
-   "value": 8978.08439,
-   "pl": -10.52222,
-   "pct": -0.117
+   "price": 3756.549,
+   "value": 8983.462679,
+   "pl": -5.143931,
+   "pct": -0.056999999999999995
   }
  ],
  "trade_count": 104,
@@ -394,6 +394,14 @@
  },
  "log": [
   {
+   "t": "2026-12-04T18:46:39+00:00",
+   "msg": "No good movers right now. Waiting."
+  },
+  {
+   "t": "2026-12-04T18:46:38+00:00",
+   "msg": "\u2014 Account $91,149.55 (-0.56% today) | stock market OPEN"
+  },
+  {
    "t": "2026-12-04T17:46:43+00:00",
    "msg": "No good movers right now. Waiting."
   },
@@ -704,14 +712,6 @@
   {
    "t": "2026-12-02T02:50:44+00:00",
    "msg": "\u2014 Account $94,811.09 (-0.43% today) | stock market closed"
-  },
-  {
-   "t": "2026-12-02T00:20:47+00:00",
-   "msg": "Holding 5 trades (max 5). Watching them."
-  },
-  {
-   "t": "2026-12-02T00:20:46+00:00",
-   "msg": "\u2014 Account $95,338.52 (+0.12% today) | stock market closed"
   }
  ]
 }
