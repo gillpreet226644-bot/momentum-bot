@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T14:39:45+00:00",
+ "updated": "2026-12-04T15:44:36+00:00",
  "mode": "PAPER",
  "settings": {
   "stop_loss": 5,
@@ -7,9 +7,9 @@
   "per_trade": 10,
   "max_trades": 5
  },
- "equity": 92190.85,
+ "equity": 91316.2,
  "last_equity": 91664.6016150978,
- "cash": 55006.93,
+ "cash": 60279.35,
  "market_open": true,
  "positions": [
   {
@@ -23,21 +23,21 @@
   },
   {
    "symbol": "BATUSD",
-   "qty": 128766.763350947,
+   "qty": 47794.657761947,
    "entry": 0.070714423,
-   "price": 0.07272,
-   "value": 9363.919031,
-   "pl": 258.251659,
-   "pct": 2.836
+   "price": 0.066977,
+   "value": 3201.142793,
+   "pl": -178.628853,
+   "pct": -5.285
   },
   {
    "symbol": "PAXGUSD",
    "qty": 2.391413683,
    "entry": 3758.7,
-   "price": 3720.99,
-   "value": 8898.4264,
-   "pl": -90.18021,
-   "pct": -1.0030000000000001
+   "price": 3727.558,
+   "value": 8914.133205,
+   "pl": -74.473405,
+   "pct": -0.8290000000000001
   }
  ],
  "trade_count": 103,
@@ -47,7 +47,7 @@
    "side": "buy",
    "qty": 75143.545751633,
    "price": 0.120036,
-   "t": "2026-12-04T14:39:45.545596914Z"
+   "t": "2026-12-04T14:39:45.545597Z"
   },
   {
    "symbol": "BAT/USD",
@@ -326,6 +326,13 @@
  "history": [],
  "closed": [
   {
+   "symbol": "BATUSD",
+   "pl": -481.26,
+   "pct": -5.29,
+   "reason": "stop-loss",
+   "t": "2026-12-04T15:44:34+00:00"
+  },
+  {
    "symbol": "SKYUSD",
    "pl": -900.62,
    "pct": -9.73,
@@ -390,11 +397,23 @@
   }
  ],
  "totals": {
-  "closed": 9,
+  "closed": 10,
   "wins": 0,
-  "realized": -5459.02
+  "realized": -5940.28
  },
  "log": [
+  {
+   "t": "2026-12-04T15:44:36+00:00",
+   "msg": "No good movers right now. Waiting."
+  },
+  {
+   "t": "2026-12-04T15:44:34+00:00",
+   "msg": "\ud83d\udcb0 SOLD BATUSD - stop-loss (-5.3%), profit/loss $-481.26"
+  },
+  {
+   "t": "2026-12-04T15:44:34+00:00",
+   "msg": "\u2014 Account $91,467.05 (-0.22% today) | stock market OPEN"
+  },
   {
    "t": "2026-12-04T14:39:45+00:00",
    "msg": "\ud83d\uded2 BOUGHT ARB/USD (~$9,198) - up 3.1% today at $0.1232"
@@ -702,18 +721,6 @@
   {
    "t": "2026-12-01T20:54:35+00:00",
    "msg": "\u2014 Account $95,480.41 (+0.27% today) | stock market OPEN"
-  },
-  {
-   "t": "2026-12-01T18:45:31+00:00",
-   "msg": "Holding 5 trades (max 5). Watching them."
-  },
-  {
-   "t": "2026-12-01T18:45:31+00:00",
-   "msg": "\u2014 Account $95,480.92 (+0.27% today) | stock market OPEN"
-  },
-  {
-   "t": "2026-12-01T16:48:37+00:00",
-   "msg": "Holding 5 trades (max 5). Watching them."
   }
  ]
 }
