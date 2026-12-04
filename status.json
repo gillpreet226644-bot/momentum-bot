@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T08:36:38+00:00",
+ "updated": "2026-12-04T09:50:48+00:00",
  "mode": "PAPER",
  "settings": {
   "stop_loss": 5,
@@ -7,8 +7,8 @@
   "per_trade": 10,
   "max_trades": 5
  },
- "equity": 91799.97,
- "last_equity": 94455.74651115632,
+ "equity": 91775.53,
+ "last_equity": 91664.6016150978,
  "cash": 64026.86,
  "market_open": false,
  "positions": [
@@ -25,10 +25,10 @@
    "symbol": "PAXGUSD",
    "qty": 2.391413683,
    "entry": 3758.7,
-   "price": 3647.5,
-   "value": 8722.681409,
-   "pl": -265.925201,
-   "pct": -2.9579999999999997
+   "price": 3637.28,
+   "value": 8698.241161,
+   "pl": -290.365449,
+   "pct": -3.2300000000000004
   }
  ],
  "trade_count": 102,
@@ -387,6 +387,14 @@
  },
  "log": [
   {
+   "t": "2026-12-04T09:50:48+00:00",
+   "msg": "No good movers right now. Waiting."
+  },
+  {
+   "t": "2026-12-04T09:50:47+00:00",
+   "msg": "\u2014 Account $91,775.53 (+0.12% today) | stock market closed"
+  },
+  {
    "t": "2026-12-04T08:36:38+00:00",
    "msg": "No good movers right now. Waiting."
   },
@@ -697,14 +705,6 @@
   {
    "t": "2026-12-01T07:41:15+00:00",
    "msg": "Top movers: SKY/USD +3.5%"
-  },
-  {
-   "t": "2026-12-01T07:41:13+00:00",
-   "msg": "\ud83d\udcb0 SOLD LTCUSD - stop-loss (-5.5%), profit/loss $-516.02"
-  },
-  {
-   "t": "2026-12-01T07:41:13+00:00",
-   "msg": "\u2014 Account $94,663.01 (-0.34% today) | stock market closed"
   }
  ]
 }
