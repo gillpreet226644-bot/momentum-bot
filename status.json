@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T15:44:36+00:00",
+ "updated": "2026-12-04T16:44:02+00:00",
  "mode": "PAPER",
  "settings": {
   "stop_loss": 5,
@@ -7,9 +7,9 @@
   "per_trade": 10,
   "max_trades": 5
  },
- "equity": 91316.2,
+ "equity": 91257.42,
  "last_equity": 91664.6016150978,
- "cash": 60279.35,
+ "cash": 63368.52,
  "market_open": true,
  "positions": [
   {
@@ -22,26 +22,24 @@
    "pct": 2.611
   },
   {
-   "symbol": "BATUSD",
-   "qty": 47794.657761947,
-   "entry": 0.070714423,
-   "price": 0.066977,
-   "value": 3201.142793,
-   "pl": -178.628853,
-   "pct": -5.285
-  },
-  {
    "symbol": "PAXGUSD",
    "qty": 2.391413683,
    "entry": 3758.7,
-   "price": 3727.558,
-   "value": 8914.133205,
-   "pl": -74.473405,
-   "pct": -0.8290000000000001
+   "price": 3749.8,
+   "value": 8967.323029,
+   "pl": -21.283581,
+   "pct": -0.23700000000000002
   }
  ],
- "trade_count": 103,
+ "trade_count": 104,
  "orders": [
+  {
+   "symbol": "BAT/USD",
+   "side": "sell",
+   "qty": 128766.763350947,
+   "price": 0.065034976,
+   "t": "2026-12-04T15:44:37.442343Z"
+  },
   {
    "symbol": "ARB/USD",
    "side": "buy",
@@ -314,13 +312,6 @@
    "qty": 12.0,
    "price": 267.316667,
    "t": "2026-11-18T18:25:43.003691Z"
-  },
-  {
-   "symbol": "MSFT",
-   "side": "sell",
-   "qty": 13.0,
-   "price": 505.369231,
-   "t": "2026-11-18T18:06:45.96508Z"
   }
  ],
  "history": [],
@@ -402,6 +393,14 @@
   "realized": -5940.28
  },
  "log": [
+  {
+   "t": "2026-12-04T16:44:02+00:00",
+   "msg": "No good movers right now. Waiting."
+  },
+  {
+   "t": "2026-12-04T16:44:01+00:00",
+   "msg": "\u2014 Account $91,257.42 (-0.44% today) | stock market OPEN"
+  },
   {
    "t": "2026-12-04T15:44:36+00:00",
    "msg": "No good movers right now. Waiting."
@@ -713,14 +712,6 @@
   {
    "t": "2026-12-01T22:40:02+00:00",
    "msg": "\u2014 Account $95,454.19 (+0.24% today) | stock market closed"
-  },
-  {
-   "t": "2026-12-01T20:54:36+00:00",
-   "msg": "Holding 5 trades (max 5). Watching them."
-  },
-  {
-   "t": "2026-12-01T20:54:35+00:00",
-   "msg": "\u2014 Account $95,480.41 (+0.27% today) | stock market OPEN"
   }
  ]
 }
