@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T00:47:00+00:00",
+ "updated": "2026-12-05T02:20:18+00:00",
  "mode": "PAPER",
  "settings": {
   "stop_loss": 5,
@@ -7,47 +7,54 @@
   "per_trade": 10,
   "max_trades": 5
  },
- "equity": 90447.14,
+ "equity": 89415.77,
  "last_equity": 91664.6016150978,
- "cash": 44328.1,
+ "cash": 44374.82,
  "market_open": false,
  "positions": [
   {
    "symbol": "CRVUSD",
    "qty": 68805.863083876,
    "entry": 0.129314615,
-   "price": 0.133451969,
-   "value": 9182.277907,
-   "pl": 284.674213,
-   "pct": 3.199
+   "price": 0.127497,
+   "value": 8772.541126,
+   "pl": -125.062568,
+   "pct": -1.406
   },
   {
    "symbol": "PAXGUSD",
    "qty": 2.391413683,
    "entry": 3758.7,
-   "price": 3781.18,
-   "value": 9042.36559,
-   "pl": 53.75898,
-   "pct": 0.598
+   "price": 3779.94,
+   "value": 9039.400237,
+   "pl": 50.793627,
+   "pct": 0.565
   },
   {
    "symbol": "XTZUSD",
-   "qty": 14999.907444,
-   "entry": 0.185999878,
-   "price": 0.2007,
-   "value": 3010.481424,
-   "pl": 220.500469,
-   "pct": 7.9030000000000005
+   "qty": 47502.649381401,
+   "entry": 0.188126548,
+   "price": 0.1799,
+   "value": 8545.726624,
+   "pl": -390.782825,
+   "pct": -4.373
   }
  ],
- "trade_count": 106,
+ "trade_count": 107,
  "orders": [
   {
    "symbol": "CRV/USD",
    "side": "buy",
    "qty": 68957.569737299,
    "price": 0.129314615,
-   "t": "2026-12-05T00:47:00.841976373Z"
+   "t": "2026-12-05T00:47:00.841976Z"
+  },
+  {
+   "symbol": "XTZ/USD",
+   "side": "buy",
+   "qty": 47574.772087907,
+   "price": 0.188125876,
+   "t": "2026-12-05T00:47:00.962516Z"
   },
   {
    "symbol": "ARB/USD",
@@ -314,13 +321,6 @@
    "qty": 24.0,
    "price": 271.628333,
    "t": "2026-11-18T18:53:41.673497Z"
-  },
-  {
-   "symbol": "IWM",
-   "side": "sell",
-   "qty": 12.0,
-   "price": 271.6325,
-   "t": "2026-11-18T18:53:40.29038Z"
   }
  ],
  "history": [],
@@ -409,6 +409,14 @@
   "realized": -7553.35
  },
  "log": [
+  {
+   "t": "2026-12-05T02:20:18+00:00",
+   "msg": "Holding 5 trades (max 5). Watching them."
+  },
+  {
+   "t": "2026-12-05T02:20:17+00:00",
+   "msg": "\u2014 Account $89,415.77 (-2.45% today) | stock market closed"
+  },
   {
    "t": "2026-12-05T00:47:00+00:00",
    "msg": "\ud83d\uded2 BOUGHT POL/USD (~$8,997) - up 3.2% today at $0.06323"
@@ -720,14 +728,6 @@
   {
    "t": "2026-12-02T22:37:56+00:00",
    "msg": "\u2014 Account $94,720.69 (-0.07% today) | stock market closed"
-  },
-  {
-   "t": "2026-12-02T20:50:17+00:00",
-   "msg": "Holding 5 trades (max 5). Watching them."
-  },
-  {
-   "t": "2026-12-02T20:50:17+00:00",
-   "msg": "\u2014 Account $94,776.27 (-0.01% today) | stock market OPEN"
   }
  ]
 }
