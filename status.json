@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T13:56:42+00:00",
+ "updated": "2026-12-05T14:49:58+00:00",
  "mode": "PAPER",
  "settings": {
   "stop_loss": 5,
@@ -7,9 +7,9 @@
   "per_trade": 10,
   "max_trades": 5
  },
- "equity": 89293.3,
+ "equity": 89395.76,
  "last_equity": 89405.34142258012,
- "cash": 49699.74,
+ "cash": 52760.22,
  "market_open": false,
  "positions": [
   {
@@ -25,10 +25,10 @@
    "symbol": "PAXGUSD",
    "qty": 2.391413683,
    "entry": 3758.7,
-   "price": 3727.62,
-   "value": 8914.281473,
-   "pl": -74.325137,
-   "pct": -0.827
+   "price": 3765.85,
+   "value": 9005.705218,
+   "pl": 17.098608,
+   "pct": 0.19
   }
  ],
  "trade_count": 108,
@@ -38,7 +38,7 @@
    "side": "sell",
    "qty": 47502.649381401,
    "price": 0.176794454,
-   "t": "2026-12-05T13:56:42.764032179Z"
+   "t": "2026-12-05T13:56:42.764032Z"
   },
   {
    "symbol": "CRV/USD",
@@ -408,6 +408,14 @@
  },
  "log": [
   {
+   "t": "2026-12-05T14:49:58+00:00",
+   "msg": "No good movers right now. Waiting."
+  },
+  {
+   "t": "2026-12-05T14:49:58+00:00",
+   "msg": "\u2014 Account $89,395.76 (-0.01% today) | stock market closed"
+  },
+  {
    "t": "2026-12-05T13:56:42+00:00",
    "msg": "Holding 5 trades (max 5). Watching them."
   },
@@ -718,14 +726,6 @@
   {
    "t": "2026-12-03T21:33:18+00:00",
    "msg": "\u2014 Account $91,684.62 (-2.93% today) | stock market closed"
-  },
-  {
-   "t": "2026-12-03T19:30:40+00:00",
-   "msg": "\ud83d\uded2 BOUGHT PAXG/USD (~$9,184) - up 3.5% today at $3,760"
-  },
-  {
-   "t": "2026-12-03T19:30:40+00:00",
-   "msg": "Top movers: PAXG/USD +3.5%"
   }
  ]
 }
