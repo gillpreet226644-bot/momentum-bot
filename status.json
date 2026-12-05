@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T12:45:10+00:00",
+ "updated": "2026-12-05T13:56:42+00:00",
  "mode": "PAPER",
  "settings": {
   "stop_loss": 5,
@@ -7,9 +7,9 @@
   "per_trade": 10,
   "max_trades": 5
  },
- "equity": 89562.16,
+ "equity": 89293.3,
  "last_equity": 89405.34142258012,
- "cash": 44374.82,
+ "cash": 49699.74,
  "market_open": false,
  "positions": [
   {
@@ -25,23 +25,21 @@
    "symbol": "PAXGUSD",
    "qty": 2.391413683,
    "entry": 3758.7,
-   "price": 3768.39,
-   "value": 9011.779409,
-   "pl": 23.172799,
-   "pct": 0.258
-  },
-  {
-   "symbol": "XTZUSD",
-   "qty": 47502.649381401,
-   "entry": 0.188130349,
-   "price": 0.1799,
-   "value": 8545.726624,
-   "pl": -390.963383,
-   "pct": -4.375
+   "price": 3727.62,
+   "value": 8914.281473,
+   "pl": -74.325137,
+   "pct": -0.827
   }
  ],
- "trade_count": 107,
+ "trade_count": 108,
  "orders": [
+  {
+   "symbol": "XTZ/USD",
+   "side": "sell",
+   "qty": 47502.649381401,
+   "price": 0.176794454,
+   "t": "2026-12-05T13:56:42.764032179Z"
+  },
   {
    "symbol": "CRV/USD",
    "side": "buy",
@@ -314,17 +312,17 @@
    "qty": 5.0,
    "price": 616.264,
    "t": "2026-11-18T18:53:42.482029Z"
-  },
-  {
-   "symbol": "IWM",
-   "side": "sell",
-   "qty": 24.0,
-   "price": 271.628333,
-   "t": "2026-11-18T18:53:41.673497Z"
   }
  ],
  "history": [],
  "closed": [
+  {
+   "symbol": "XTZUSD",
+   "pl": -620.65,
+   "pct": -6.94,
+   "reason": "stop-loss",
+   "t": "2026-12-05T13:56:42+00:00"
+  },
   {
    "symbol": "ARBUSD",
    "pl": -1613.07,
@@ -404,11 +402,23 @@
   }
  ],
  "totals": {
-  "closed": 11,
+  "closed": 12,
   "wins": 0,
-  "realized": -7553.35
+  "realized": -8174.0
  },
  "log": [
+  {
+   "t": "2026-12-05T13:56:42+00:00",
+   "msg": "Holding 5 trades (max 5). Watching them."
+  },
+  {
+   "t": "2026-12-05T13:56:42+00:00",
+   "msg": "\ud83d\udcb0 SOLD XTZUSD - stop-loss (-6.9%), profit/loss $-620.65"
+  },
+  {
+   "t": "2026-12-05T13:56:42+00:00",
+   "msg": "\u2014 Account $89,234.97 (-0.19% today) | stock market closed"
+  },
   {
    "t": "2026-12-05T12:45:10+00:00",
    "msg": "Holding 5 trades (max 5). Watching them."
@@ -716,18 +726,6 @@
   {
    "t": "2026-12-03T19:30:40+00:00",
    "msg": "Top movers: PAXG/USD +3.5%"
-  },
-  {
-   "t": "2026-12-03T19:30:39+00:00",
-   "msg": "\u2014 Account $91,841.23 (-2.77% today) | stock market OPEN"
-  },
-  {
-   "t": "2026-12-03T17:44:49+00:00",
-   "msg": "No good movers right now. Waiting."
-  },
-  {
-   "t": "2026-12-03T17:44:47+00:00",
-   "msg": "\u2014 Account $91,841.23 (-2.77% today) | stock market OPEN"
   }
  ]
 }
