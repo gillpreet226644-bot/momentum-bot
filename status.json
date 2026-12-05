@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T03:32:16+00:00",
+ "updated": "2026-12-05T04:37:28+00:00",
  "mode": "PAPER",
  "settings": {
   "stop_loss": 5,
@@ -7,7 +7,7 @@
   "per_trade": 10,
   "max_trades": 5
  },
- "equity": 89596.5,
+ "equity": 89481.28,
  "last_equity": 91664.6016150978,
  "cash": 44374.82,
  "market_open": false,
@@ -25,10 +25,10 @@
    "symbol": "PAXGUSD",
    "qty": 2.391413683,
    "entry": 3758.7,
-   "price": 3782.75,
-   "value": 9046.120109,
-   "pl": 57.513499,
-   "pct": 0.64
+   "price": 3734.57,
+   "value": 8930.901798,
+   "pl": -57.704812,
+   "pct": -0.642
   },
   {
    "symbol": "XTZUSD",
@@ -410,6 +410,14 @@
  },
  "log": [
   {
+   "t": "2026-12-05T04:37:28+00:00",
+   "msg": "Holding 5 trades (max 5). Watching them."
+  },
+  {
+   "t": "2026-12-05T04:37:27+00:00",
+   "msg": "\u2014 Account $89,481.28 (-2.38% today) | stock market closed"
+  },
+  {
    "t": "2026-12-05T03:32:16+00:00",
    "msg": "Holding 5 trades (max 5). Watching them."
   },
@@ -720,14 +728,6 @@
   {
    "t": "2026-12-03T03:19:25+00:00",
    "msg": "\u2014 Account $94,459.72 (-0.34% today) | stock market closed"
-  },
-  {
-   "t": "2026-12-03T00:39:56+00:00",
-   "msg": "Holding 5 trades (max 5). Watching them."
-  },
-  {
-   "t": "2026-12-03T00:39:55+00:00",
-   "msg": "\u2014 Account $94,397.70 (-0.41% today) | stock market closed"
   }
  ]
 }
