@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T23:41:11+00:00",
+ "updated": "2026-12-05T00:47:00+00:00",
  "mode": "PAPER",
  "settings": {
   "stop_loss": 5,
@@ -7,29 +7,54 @@
   "per_trade": 10,
   "max_trades": 5
  },
- "equity": 89934.55,
+ "equity": 90447.14,
  "last_equity": 91664.6016150978,
- "cash": 71238.87,
+ "cash": 44328.1,
  "market_open": false,
  "positions": [
+  {
+   "symbol": "CRVUSD",
+   "qty": 68805.863083876,
+   "entry": 0.129314615,
+   "price": 0.133451969,
+   "value": 9182.277907,
+   "pl": 284.674213,
+   "pct": 3.199
+  },
   {
    "symbol": "PAXGUSD",
    "qty": 2.391413683,
    "entry": 3758.7,
-   "price": 3767.3,
-   "value": 9009.172768,
-   "pl": 20.566158,
-   "pct": 0.22899999999999998
+   "price": 3781.18,
+   "value": 9042.36559,
+   "pl": 53.75898,
+   "pct": 0.598
+  },
+  {
+   "symbol": "XTZUSD",
+   "qty": 14999.907444,
+   "entry": 0.185999878,
+   "price": 0.2007,
+   "value": 3010.481424,
+   "pl": 220.500469,
+   "pct": 7.9030000000000005
   }
  ],
- "trade_count": 105,
+ "trade_count": 106,
  "orders": [
+  {
+   "symbol": "CRV/USD",
+   "side": "buy",
+   "qty": 68957.569737299,
+   "price": 0.129314615,
+   "t": "2026-12-05T00:47:00.841976373Z"
+  },
   {
    "symbol": "ARB/USD",
    "side": "sell",
    "qty": 74978.229950979,
    "price": 0.1052,
-   "t": "2026-12-04T23:41:11.229426203Z"
+   "t": "2026-12-04T23:41:11.229426Z"
   },
   {
    "symbol": "BAT/USD",
@@ -296,13 +321,6 @@
    "qty": 12.0,
    "price": 271.6325,
    "t": "2026-11-18T18:53:40.29038Z"
-  },
-  {
-   "symbol": "AMZN",
-   "side": "buy",
-   "qty": 24.0,
-   "price": 267.32,
-   "t": "2026-11-18T18:25:42.249996Z"
   }
  ],
  "history": [],
@@ -391,6 +409,26 @@
   "realized": -7553.35
  },
  "log": [
+  {
+   "t": "2026-12-05T00:47:00+00:00",
+   "msg": "\ud83d\uded2 BOUGHT POL/USD (~$8,997) - up 3.2% today at $0.06323"
+  },
+  {
+   "t": "2026-12-05T00:47:00+00:00",
+   "msg": "\ud83d\uded2 BOUGHT CRV/USD (~$8,997) - up 3.4% today at $0.1335"
+  },
+  {
+   "t": "2026-12-05T00:47:00+00:00",
+   "msg": "\ud83d\uded2 BOUGHT XTZ/USD (~$8,997) - up 7.2% today at $0.2007"
+  },
+  {
+   "t": "2026-12-05T00:47:00+00:00",
+   "msg": "Top movers: XTZ/USD +7.2%, CRV/USD +3.4%, POL/USD +3.2%"
+  },
+  {
+   "t": "2026-12-05T00:47:00+00:00",
+   "msg": "\u2014 Account $89,967.75 (-1.85% today) | stock market closed"
+  },
   {
    "t": "2026-12-04T23:41:11+00:00",
    "msg": "No good movers right now. Waiting."
@@ -690,26 +728,6 @@
   {
    "t": "2026-12-02T20:50:17+00:00",
    "msg": "\u2014 Account $94,776.27 (-0.01% today) | stock market OPEN"
-  },
-  {
-   "t": "2026-12-02T18:41:49+00:00",
-   "msg": "Holding 5 trades (max 5). Watching them."
-  },
-  {
-   "t": "2026-12-02T18:41:48+00:00",
-   "msg": "\u2014 Account $94,707.31 (-0.08% today) | stock market OPEN"
-  },
-  {
-   "t": "2026-12-02T16:46:15+00:00",
-   "msg": "Holding 5 trades (max 5). Watching them."
-  },
-  {
-   "t": "2026-12-02T16:46:14+00:00",
-   "msg": "\u2014 Account $94,665.47 (-0.13% today) | stock market OPEN"
-  },
-  {
-   "t": "2026-12-02T14:38:18+00:00",
-   "msg": "Holding 5 trades (max 5). Watching them."
   }
  ]
 }
