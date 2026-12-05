@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T06:41:12+00:00",
+ "updated": "2026-12-05T08:01:23+00:00",
  "mode": "PAPER",
  "settings": {
   "stop_loss": 5,
@@ -7,7 +7,7 @@
   "per_trade": 10,
   "max_trades": 5
  },
- "equity": 89570.29,
+ "equity": 89453.95,
  "last_equity": 91664.6016150978,
  "cash": 44374.82,
  "market_open": false,
@@ -25,10 +25,10 @@
    "symbol": "PAXGUSD",
    "qty": 2.391413683,
    "entry": 3758.7,
-   "price": 3771.79,
-   "value": 9019.910215,
-   "pl": 31.303605,
-   "pct": 0.348
+   "price": 3723.142,
+   "value": 8903.572723,
+   "pl": -85.033887,
+   "pct": -0.946
   },
   {
    "symbol": "XTZUSD",
@@ -410,6 +410,14 @@
  },
  "log": [
   {
+   "t": "2026-12-05T08:01:23+00:00",
+   "msg": "Holding 5 trades (max 5). Watching them."
+  },
+  {
+   "t": "2026-12-05T08:01:22+00:00",
+   "msg": "\u2014 Account $89,453.95 (-2.41% today) | stock market closed"
+  },
+  {
    "t": "2026-12-05T06:41:12+00:00",
    "msg": "Holding 5 trades (max 5). Watching them."
   },
@@ -720,14 +728,6 @@
   {
    "t": "2026-12-03T07:58:16+00:00",
    "msg": "No good movers right now. Waiting."
-  },
-  {
-   "t": "2026-12-03T07:58:15+00:00",
-   "msg": "\ud83d\udcb0 SOLD ETHUSD - stop-loss (-5.8%), profit/loss $-551.47"
-  },
-  {
-   "t": "2026-12-03T07:58:15+00:00",
-   "msg": "\u2014 Account $93,272.91 (-1.60% today) | stock market closed"
   }
  ]
 }
