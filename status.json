@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T08:56:38+00:00",
+ "updated": "2026-12-05T09:55:01+00:00",
  "mode": "PAPER",
  "settings": {
   "stop_loss": 5,
@@ -7,7 +7,7 @@
   "per_trade": 10,
   "max_trades": 5
  },
- "equity": 89572.42,
+ "equity": 89481.42,
  "last_equity": 89405.34142258012,
  "cash": 44374.82,
  "market_open": false,
@@ -25,10 +25,10 @@
    "symbol": "PAXGUSD",
    "qty": 2.391413683,
    "entry": 3758.7,
-   "price": 3772.68,
-   "value": 9022.038574,
-   "pl": 33.431964,
-   "pct": 0.372
+   "price": 3734.63,
+   "value": 8931.045283,
+   "pl": -57.561327,
+   "pct": -0.64
   },
   {
    "symbol": "XTZUSD",
@@ -410,6 +410,14 @@
  },
  "log": [
   {
+   "t": "2026-12-05T09:55:01+00:00",
+   "msg": "Holding 5 trades (max 5). Watching them."
+  },
+  {
+   "t": "2026-12-05T09:55:01+00:00",
+   "msg": "\u2014 Account $89,481.42 (+0.09% today) | stock market closed"
+  },
+  {
    "t": "2026-12-05T08:56:38+00:00",
    "msg": "Holding 5 trades (max 5). Watching them."
   },
@@ -720,14 +728,6 @@
   {
    "t": "2026-12-03T13:05:36+00:00",
    "msg": "\ud83d\udcb0 SOLD BCHUSD - stop-loss (-5.0%), profit/loss $-465.28"
-  },
-  {
-   "t": "2026-12-03T13:05:36+00:00",
-   "msg": "\u2014 Account $92,454.12 (-2.12% today) | stock market closed"
-  },
-  {
-   "t": "2026-12-03T10:44:28+00:00",
-   "msg": "No good movers right now. Waiting."
   }
  ]
 }
