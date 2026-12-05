@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T11:48:48+00:00",
+ "updated": "2026-12-05T12:45:10+00:00",
  "mode": "PAPER",
  "settings": {
   "stop_loss": 5,
@@ -7,7 +7,7 @@
   "per_trade": 10,
   "max_trades": 5
  },
- "equity": 89485.87,
+ "equity": 89562.16,
  "last_equity": 89405.34142258012,
  "cash": 44374.82,
  "market_open": false,
@@ -25,10 +25,10 @@
    "symbol": "PAXGUSD",
    "qty": 2.391413683,
    "entry": 3758.7,
-   "price": 3736.49,
-   "value": 8935.493312,
-   "pl": -53.113298,
-   "pct": -0.5910000000000001
+   "price": 3768.39,
+   "value": 9011.779409,
+   "pl": 23.172799,
+   "pct": 0.258
   },
   {
    "symbol": "XTZUSD",
@@ -410,6 +410,14 @@
  },
  "log": [
   {
+   "t": "2026-12-05T12:45:10+00:00",
+   "msg": "Holding 5 trades (max 5). Watching them."
+  },
+  {
+   "t": "2026-12-05T12:45:10+00:00",
+   "msg": "\u2014 Account $89,562.16 (+0.18% today) | stock market closed"
+  },
+  {
    "t": "2026-12-05T11:48:48+00:00",
    "msg": "Holding 5 trades (max 5). Watching them."
   },
@@ -720,14 +728,6 @@
   {
    "t": "2026-12-03T17:44:47+00:00",
    "msg": "\u2014 Account $91,841.23 (-2.77% today) | stock market OPEN"
-  },
-  {
-   "t": "2026-12-03T15:40:04+00:00",
-   "msg": "No good movers right now. Waiting."
-  },
-  {
-   "t": "2026-12-03T15:40:04+00:00",
-   "msg": "\ud83d\udcb0 SOLD SKYUSD - stop-loss (-9.7%), profit/loss $-900.62"
   }
  ]
 }
