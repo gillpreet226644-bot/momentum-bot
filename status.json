@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T14:18:41+00:00",
+ "updated": "2026-12-06T15:12:41+00:00",
  "mode": "PAPER",
  "settings": {
   "stop_loss": 5,
@@ -7,7 +7,7 @@
   "per_trade": 10,
   "max_trades": 5
  },
- "equity": 89680.82,
+ "equity": 89689.64,
  "last_equity": 89405.34142258012,
  "cash": 43845.73,
  "market_open": false,
@@ -25,10 +25,10 @@
    "symbol": "PAXGUSD",
    "qty": 2.391413683,
    "entry": 3758.7,
-   "price": 3774.59,
-   "value": 9026.606174,
-   "pl": 37.999564,
-   "pct": 0.42300000000000004
+   "price": 3778.28,
+   "value": 9035.43049,
+   "pl": 46.82388,
+   "pct": 0.521
   },
   {
    "symbol": "SUSHIUSD",
@@ -417,6 +417,14 @@
  },
  "log": [
   {
+   "t": "2026-12-06T15:12:41+00:00",
+   "msg": "Holding 5 trades (max 5). Watching them."
+  },
+  {
+   "t": "2026-12-06T15:12:40+00:00",
+   "msg": "\u2014 Account $89,689.64 (+0.32% today) | stock market closed"
+  },
+  {
    "t": "2026-12-06T14:18:41+00:00",
    "msg": "Holding 5 trades (max 5). Watching them."
   },
@@ -727,14 +735,6 @@
   {
    "t": "2026-12-05T00:47:00+00:00",
    "msg": "\ud83d\uded2 BOUGHT CRV/USD (~$8,997) - up 3.4% today at $0.1335"
-  },
-  {
-   "t": "2026-12-05T00:47:00+00:00",
-   "msg": "\ud83d\uded2 BOUGHT XTZ/USD (~$8,997) - up 7.2% today at $0.2007"
-  },
-  {
-   "t": "2026-12-05T00:47:00+00:00",
-   "msg": "Top movers: XTZ/USD +7.2%, CRV/USD +3.4%, POL/USD +3.2%"
   }
  ]
 }
