@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T02:50:17+00:00",
+ "updated": "2026-12-06T03:48:33+00:00",
  "mode": "PAPER",
  "settings": {
   "stop_loss": 5,
@@ -7,7 +7,7 @@
   "per_trade": 10,
   "max_trades": 5
  },
- "equity": 89194.11,
+ "equity": 89199.11,
  "last_equity": 89405.34142258012,
  "cash": 43845.73,
  "market_open": false,
@@ -25,10 +25,10 @@
    "symbol": "PAXGUSD",
    "qty": 2.391413683,
    "entry": 3758.7,
-   "price": 3731.07,
-   "value": 8922.53185,
-   "pl": -66.07476,
-   "pct": -0.735
+   "price": 3733.16,
+   "value": 8927.529905,
+   "pl": -61.076705,
+   "pct": -0.679
   },
   {
    "symbol": "SUSHIUSD",
@@ -417,6 +417,14 @@
  },
  "log": [
   {
+   "t": "2026-12-06T03:48:33+00:00",
+   "msg": "Holding 5 trades (max 5). Watching them."
+  },
+  {
+   "t": "2026-12-06T03:48:32+00:00",
+   "msg": "\u2014 Account $89,199.11 (-0.23% today) | stock market closed"
+  },
+  {
    "t": "2026-12-06T02:50:17+00:00",
    "msg": "Holding 5 trades (max 5). Watching them."
   },
@@ -727,14 +735,6 @@
   {
    "t": "2026-12-04T15:44:34+00:00",
    "msg": "\ud83d\udcb0 SOLD BATUSD - stop-loss (-5.3%), profit/loss $-481.26"
-  },
-  {
-   "t": "2026-12-04T15:44:34+00:00",
-   "msg": "\u2014 Account $91,467.05 (-0.22% today) | stock market OPEN"
-  },
-  {
-   "t": "2026-12-04T14:39:45+00:00",
-   "msg": "\ud83d\uded2 BOUGHT ARB/USD (~$9,198) - up 3.1% today at $0.1232"
   }
  ]
 }
