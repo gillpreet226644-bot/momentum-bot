@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T00:30:54+00:00",
+ "updated": "2026-12-06T01:53:54+00:00",
  "mode": "PAPER",
  "settings": {
   "stop_loss": 5,
@@ -7,41 +7,48 @@
   "per_trade": 10,
   "max_trades": 5
  },
- "equity": 89331.36,
+ "equity": 89282.38,
  "last_equity": 89405.34142258012,
- "cash": 43829.19,
+ "cash": 43845.73,
  "market_open": false,
  "positions": [
   {
    "symbol": "CRVUSD",
    "qty": 68805.863083876,
    "entry": 0.129317293,
-   "price": 0.130026,
-   "value": 8946.551153,
-   "pl": 48.763196,
-   "pct": 0.5479999999999999
+   "price": 0.12715,
+   "value": 8748.665491,
+   "pl": -149.122466,
+   "pct": -1.6760000000000002
   },
   {
    "symbol": "PAXGUSD",
    "qty": 2.391413683,
    "entry": 3758.7,
-   "price": 3728.92,
-   "value": 8917.390311,
-   "pl": -71.216299,
-   "pct": -0.792
+   "price": 3767.98,
+   "value": 9010.798929,
+   "pl": 22.192319,
+   "pct": 0.247
   },
   {
    "symbol": "SUSHIUSD",
-   "qty": 10028.329032,
-   "entry": 0.117593974,
+   "qty": 74800.215327027,
+   "entry": 0.119018471,
    "price": 0.120239,
-   "value": 1205.796254,
-   "pl": 26.525191,
-   "pct": 2.249
+   "value": 8993.903091,
+   "pl": 91.295832,
+   "pct": 1.0250000000000001
   }
  ],
- "trade_count": 108,
+ "trade_count": 109,
  "orders": [
+  {
+   "symbol": "SUSHI/USD",
+   "side": "buy",
+   "qty": 74900.145942158,
+   "price": 0.119018281,
+   "t": "2026-12-06T00:30:56.008743Z"
+  },
   {
    "symbol": "XTZ/USD",
    "side": "sell",
@@ -314,13 +321,6 @@
    "qty": 12.0,
    "price": 270.339167,
    "t": "2026-11-18T19:07:16.396714Z"
-  },
-  {
-   "symbol": "META",
-   "side": "sell",
-   "qty": 5.0,
-   "price": 616.264,
-   "t": "2026-11-18T18:53:42.482029Z"
   }
  ],
  "history": [],
@@ -416,6 +416,14 @@
   "realized": -8174.0
  },
  "log": [
+  {
+   "t": "2026-12-06T01:53:54+00:00",
+   "msg": "Holding 5 trades (max 5). Watching them."
+  },
+  {
+   "t": "2026-12-06T01:53:53+00:00",
+   "msg": "\u2014 Account $89,282.38 (-0.14% today) | stock market closed"
+  },
   {
    "t": "2026-12-06T00:30:54+00:00",
    "msg": "\ud83d\uded2 BOUGHT SUSHI/USD (~$8,931) - up 3.6% today at $0.1202"
@@ -727,14 +735,6 @@
   {
    "t": "2026-12-04T14:39:43+00:00",
    "msg": "\u2014 Account $91,975.72 (+0.34% today) | stock market OPEN"
-  },
-  {
-   "t": "2026-12-04T13:15:47+00:00",
-   "msg": "No good movers right now. Waiting."
-  },
-  {
-   "t": "2026-12-04T13:15:45+00:00",
-   "msg": "\u2014 Account $91,690.37 (+0.03% today) | stock market closed"
   }
  ]
 }
