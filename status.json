@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T23:42:52+00:00",
+ "updated": "2026-12-06T00:30:54+00:00",
  "mode": "PAPER",
  "settings": {
   "stop_loss": 5,
@@ -7,9 +7,9 @@
   "per_trade": 10,
   "max_trades": 5
  },
- "equity": 89397.1,
+ "equity": 89331.36,
  "last_equity": 89405.34142258012,
- "cash": 52760.22,
+ "cash": 43829.19,
  "market_open": false,
  "positions": [
   {
@@ -25,10 +25,19 @@
    "symbol": "PAXGUSD",
    "qty": 2.391413683,
    "entry": 3758.7,
-   "price": 3766.41,
-   "value": 9007.04441,
-   "pl": 18.4378,
-   "pct": 0.20500000000000002
+   "price": 3728.92,
+   "value": 8917.390311,
+   "pl": -71.216299,
+   "pct": -0.792
+  },
+  {
+   "symbol": "SUSHIUSD",
+   "qty": 10028.329032,
+   "entry": 0.117593974,
+   "price": 0.120239,
+   "value": 1205.796254,
+   "pl": 26.525191,
+   "pct": 2.249
   }
  ],
  "trade_count": 108,
@@ -408,6 +417,18 @@
  },
  "log": [
   {
+   "t": "2026-12-06T00:30:54+00:00",
+   "msg": "\ud83d\uded2 BOUGHT SUSHI/USD (~$8,931) - up 3.6% today at $0.1202"
+  },
+  {
+   "t": "2026-12-06T00:30:54+00:00",
+   "msg": "Top movers: SUSHI/USD +3.6%"
+  },
+  {
+   "t": "2026-12-06T00:30:53+00:00",
+   "msg": "\u2014 Account $89,310.17 (-0.11% today) | stock market closed"
+  },
+  {
    "t": "2026-12-05T23:42:52+00:00",
    "msg": "No good movers right now. Waiting."
   },
@@ -714,18 +735,6 @@
   {
    "t": "2026-12-04T13:15:45+00:00",
    "msg": "\u2014 Account $91,690.37 (+0.03% today) | stock market closed"
-  },
-  {
-   "t": "2026-12-04T11:54:28+00:00",
-   "msg": "No good movers right now. Waiting."
-  },
-  {
-   "t": "2026-12-04T11:54:28+00:00",
-   "msg": "\u2014 Account $91,724.26 (+0.07% today) | stock market closed"
-  },
-  {
-   "t": "2026-12-04T10:51:02+00:00",
-   "msg": "No good movers right now. Waiting."
   }
  ]
 }
