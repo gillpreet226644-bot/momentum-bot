@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T12:08:14+00:00",
+ "updated": "2026-12-06T13:14:41+00:00",
  "mode": "PAPER",
  "settings": {
   "stop_loss": 5,
@@ -7,7 +7,7 @@
   "per_trade": 10,
   "max_trades": 5
  },
- "equity": 89297.3,
+ "equity": 89521.63,
  "last_equity": 89405.34142258012,
  "cash": 43845.73,
  "market_open": false,
@@ -25,19 +25,19 @@
    "symbol": "PAXGUSD",
    "qty": 2.391413683,
    "entry": 3758.7,
-   "price": 3774.22,
-   "value": 9025.721351,
-   "pl": 37.114741,
-   "pct": 0.413
+   "price": 3734.75,
+   "value": 8931.332253,
+   "pl": -57.274357,
+   "pct": -0.637
   },
   {
    "symbol": "SUSHIUSD",
    "qty": 74800.215327027,
    "entry": 0.119018471,
-   "price": 0.120239,
-   "value": 8993.903091,
-   "pl": 91.295832,
-   "pct": 1.0250000000000001
+   "price": 0.1245,
+   "value": 9312.626808,
+   "pl": 410.019549,
+   "pct": 4.606
   }
  ],
  "trade_count": 109,
@@ -417,6 +417,14 @@
  },
  "log": [
   {
+   "t": "2026-12-06T13:14:41+00:00",
+   "msg": "Holding 5 trades (max 5). Watching them."
+  },
+  {
+   "t": "2026-12-06T13:14:41+00:00",
+   "msg": "\u2014 Account $89,521.63 (+0.13% today) | stock market closed"
+  },
+  {
    "t": "2026-12-06T12:08:14+00:00",
    "msg": "Holding 5 trades (max 5). Watching them."
   },
@@ -727,14 +735,6 @@
   {
    "t": "2026-12-04T23:41:11+00:00",
    "msg": "No good movers right now. Waiting."
-  },
-  {
-   "t": "2026-12-04T23:41:11+00:00",
-   "msg": "\ud83d\udcb0 SOLD ARBUSD - stop-loss (-17.9%), profit/loss $-1,613.07"
-  },
-  {
-   "t": "2026-12-04T23:41:11+00:00",
-   "msg": "\u2014 Account $89,451.22 (-2.41% today) | stock market closed"
   }
  ]
 }
