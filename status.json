@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T15:12:41+00:00",
+ "updated": "2026-12-06T16:07:28+00:00",
  "mode": "PAPER",
  "settings": {
   "stop_loss": 5,
@@ -7,7 +7,7 @@
   "per_trade": 10,
   "max_trades": 5
  },
- "equity": 89689.64,
+ "equity": 89592.24,
  "last_equity": 89405.34142258012,
  "cash": 43845.73,
  "market_open": false,
@@ -25,10 +25,10 @@
    "symbol": "PAXGUSD",
    "qty": 2.391413683,
    "entry": 3758.7,
-   "price": 3778.28,
-   "value": 9035.43049,
-   "pl": 46.82388,
-   "pct": 0.521
+   "price": 3737.55,
+   "value": 8938.028211,
+   "pl": -50.578399,
+   "pct": -0.563
   },
   {
    "symbol": "SUSHIUSD",
@@ -417,6 +417,14 @@
  },
  "log": [
   {
+   "t": "2026-12-06T16:07:28+00:00",
+   "msg": "Holding 5 trades (max 5). Watching them."
+  },
+  {
+   "t": "2026-12-06T16:07:27+00:00",
+   "msg": "\u2014 Account $89,592.24 (+0.21% today) | stock market closed"
+  },
+  {
    "t": "2026-12-06T15:12:41+00:00",
    "msg": "Holding 5 trades (max 5). Watching them."
   },
@@ -727,14 +735,6 @@
   {
    "t": "2026-12-05T02:20:17+00:00",
    "msg": "\u2014 Account $89,415.77 (-2.45% today) | stock market closed"
-  },
-  {
-   "t": "2026-12-05T00:47:00+00:00",
-   "msg": "\ud83d\uded2 BOUGHT POL/USD (~$8,997) - up 3.2% today at $0.06323"
-  },
-  {
-   "t": "2026-12-05T00:47:00+00:00",
-   "msg": "\ud83d\uded2 BOUGHT CRV/USD (~$8,997) - up 3.4% today at $0.1335"
   }
  ]
 }
