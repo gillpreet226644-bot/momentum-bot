@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T03:12:52+00:00",
+ "updated": "2026-12-08T04:29:48+00:00",
  "mode": "PAPER",
  "settings": {
   "stop_loss": 5,
@@ -7,7 +7,7 @@
   "per_trade": 10,
   "max_trades": 5
  },
- "equity": 89584.34,
+ "equity": 89581.47,
  "last_equity": 89405.34142258012,
  "cash": 43845.73,
  "market_open": false,
@@ -25,10 +25,10 @@
    "symbol": "PAXGUSD",
    "qty": 2.391413683,
    "entry": 3758.7,
-   "price": 3740.43,
-   "value": 8944.915482,
-   "pl": -43.691128,
-   "pct": -0.486
+   "price": 3739.23,
+   "value": 8942.045786,
+   "pl": -46.560824,
+   "pct": -0.518
   },
   {
    "symbol": "SUSHIUSD",
@@ -417,6 +417,14 @@
  },
  "log": [
   {
+   "t": "2026-12-08T04:29:48+00:00",
+   "msg": "Holding 5 trades (max 5). Watching them."
+  },
+  {
+   "t": "2026-12-08T04:29:47+00:00",
+   "msg": "\u2014 Account $89,581.47 (+0.20% today) | stock market closed"
+  },
+  {
    "t": "2026-12-08T03:12:52+00:00",
    "msg": "Holding 5 trades (max 5). Watching them."
   },
@@ -727,14 +735,6 @@
   {
    "t": "2026-12-06T09:17:24+00:00",
    "msg": "\u2014 Account $89,199.16 (-0.23% today) | stock market closed"
-  },
-  {
-   "t": "2026-12-06T08:19:11+00:00",
-   "msg": "Holding 5 trades (max 5). Watching them."
-  },
-  {
-   "t": "2026-12-06T08:19:10+00:00",
-   "msg": "\u2014 Account $89,199.73 (-0.23% today) | stock market closed"
   }
  ]
 }
