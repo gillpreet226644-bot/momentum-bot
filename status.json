@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T06:37:01+00:00",
+ "updated": "2026-12-08T08:07:43+00:00",
  "mode": "PAPER",
  "settings": {
   "stop_loss": 5,
@@ -7,7 +7,7 @@
   "per_trade": 10,
   "max_trades": 5
  },
- "equity": 89589.84,
+ "equity": 89811.25,
  "last_equity": 89405.34142258012,
  "cash": 43845.73,
  "market_open": false,
@@ -16,19 +16,19 @@
    "symbol": "CRVUSD",
    "qty": 68805.863083876,
    "entry": 0.129317293,
-   "price": 0.1278639,
-   "value": 8797.785997,
-   "pl": -100.00196,
-   "pct": -1.124
+   "price": 0.13107,
+   "value": 9018.384474,
+   "pl": 120.596517,
+   "pct": 1.355
   },
   {
    "symbol": "PAXGUSD",
    "qty": 2.391413683,
    "entry": 3758.7,
-   "price": 3742.73,
-   "value": 8950.415734,
-   "pl": -38.190876,
-   "pct": -0.42500000000000004
+   "price": 3743.07,
+   "value": 8951.228814,
+   "pl": -37.377796,
+   "pct": -0.416
   },
   {
    "symbol": "SUSHIUSD",
@@ -417,6 +417,14 @@
  },
  "log": [
   {
+   "t": "2026-12-08T08:07:43+00:00",
+   "msg": "Holding 5 trades (max 5). Watching them."
+  },
+  {
+   "t": "2026-12-08T08:07:43+00:00",
+   "msg": "\u2014 Account $89,811.25 (+0.45% today) | stock market closed"
+  },
+  {
    "t": "2026-12-08T06:37:01+00:00",
    "msg": "Holding 5 trades (max 5). Watching them."
   },
@@ -727,14 +735,6 @@
   {
    "t": "2026-12-06T12:08:14+00:00",
    "msg": "\u2014 Account $89,297.30 (-0.12% today) | stock market closed"
-  },
-  {
-   "t": "2026-12-06T11:14:12+00:00",
-   "msg": "Holding 5 trades (max 5). Watching them."
-  },
-  {
-   "t": "2026-12-06T11:14:11+00:00",
-   "msg": "\u2014 Account $89,295.79 (-0.12% today) | stock market closed"
   }
  ]
 }
