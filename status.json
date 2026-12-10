@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T17:53:54+00:00",
+ "updated": "2026-12-10T19:15:29+00:00",
  "mode": "PAPER",
  "settings": {
   "stop_loss": 5,
@@ -7,7 +7,7 @@
   "per_trade": 10,
   "max_trades": 5
  },
- "equity": 90447.22,
+ "equity": 90121.25,
  "last_equity": 89906.67230831164,
  "cash": 53684.55,
  "market_open": true,
@@ -16,19 +16,19 @@
    "symbol": "CRVUSD",
    "qty": 68805.863083876,
    "entry": 0.129317293,
-   "price": 0.1328,
-   "value": 9137.418618,
-   "pl": 239.630661,
-   "pct": 2.693
+   "price": 0.1288,
+   "value": 8862.195165,
+   "pl": -35.592792,
+   "pct": -0.4
   },
   {
    "symbol": "PAXGUSD",
    "qty": 2.391413683,
    "entry": 3758.7,
-   "price": 3739.2,
-   "value": 8941.974043,
-   "pl": -46.632567,
-   "pct": -0.519
+   "price": 3717.98,
+   "value": 8891.228245,
+   "pl": -97.378365,
+   "pct": -1.083
   }
  ],
  "trade_count": 110,
@@ -415,6 +415,14 @@
  },
  "log": [
   {
+   "t": "2026-12-10T19:15:29+00:00",
+   "msg": "No good movers right now. Waiting."
+  },
+  {
+   "t": "2026-12-10T19:15:28+00:00",
+   "msg": "\u2014 Account $90,121.25 (+0.24% today) | stock market OPEN"
+  },
+  {
    "t": "2026-12-10T17:53:54+00:00",
    "msg": "No good movers right now. Waiting."
   },
@@ -724,14 +732,6 @@
   },
   {
    "t": "2026-12-08T10:31:48+00:00",
-   "msg": "Holding 5 trades (max 5). Watching them."
-  },
-  {
-   "t": "2026-12-08T10:31:48+00:00",
-   "msg": "\u2014 Account $89,867.82 (+0.38% today) | stock market closed"
-  },
-  {
-   "t": "2026-12-08T09:23:56+00:00",
    "msg": "Holding 5 trades (max 5). Watching them."
   }
  ]
