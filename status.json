@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T04:47:53+00:00",
+ "updated": "2026-12-10T06:36:27+00:00",
  "mode": "PAPER",
  "settings": {
   "stop_loss": 5,
@@ -7,9 +7,9 @@
   "per_trade": 10,
   "max_trades": 5
  },
- "equity": 90624.83,
+ "equity": 90563.67,
  "last_equity": 89687.58293537573,
- "cash": 52256.58,
+ "cash": 53684.55,
  "market_open": false,
  "positions": [
   {
@@ -25,23 +25,21 @@
    "symbol": "PAXGUSD",
    "qty": 2.391413683,
    "entry": 3758.7,
-   "price": 3783.3,
-   "value": 9047.435387,
-   "pl": 58.828777,
-   "pct": 0.654
-  },
-  {
-   "symbol": "SUSHIUSD",
-   "qty": 10876.234327027,
-   "entry": 0.119020929,
-   "price": 0.13475,
-   "value": 1465.572576,
-   "pl": 171.073062,
-   "pct": 13.215
+   "price": 3773.45,
+   "value": 9023.879962,
+   "pl": 35.273352,
+   "pct": 0.392
   }
  ],
- "trade_count": 109,
+ "trade_count": 110,
  "orders": [
+  {
+   "symbol": "SUSHI/USD",
+   "side": "sell",
+   "qty": 74800.215327027,
+   "price": 0.131712335,
+   "t": "2026-12-10T04:47:55.595394Z"
+  },
   {
    "symbol": "SUSHI/USD",
    "side": "buy",
@@ -314,13 +312,6 @@
    "qty": 10.0,
    "price": 616.26,
    "t": "2026-11-18T18:53:41.472881Z"
-  },
-  {
-   "symbol": "IWM",
-   "side": "buy",
-   "qty": 12.0,
-   "price": 270.339167,
-   "t": "2026-11-18T19:07:16.396714Z"
   }
  ],
  "history": [],
@@ -423,6 +414,14 @@
   "realized": -6997.46
  },
  "log": [
+  {
+   "t": "2026-12-10T06:36:27+00:00",
+   "msg": "No good movers right now. Waiting."
+  },
+  {
+   "t": "2026-12-10T06:36:26+00:00",
+   "msg": "\u2014 Account $90,563.67 (+0.98% today) | stock market closed"
+  },
   {
    "t": "2026-12-10T04:47:53+00:00",
    "msg": "Holding 5 trades (max 5). Watching them."
@@ -733,14 +732,6 @@
   },
   {
    "t": "2026-12-08T02:07:43+00:00",
-   "msg": "Holding 5 trades (max 5). Watching them."
-  },
-  {
-   "t": "2026-12-08T02:07:42+00:00",
-   "msg": "\u2014 Account $89,577.64 (+0.19% today) | stock market closed"
-  },
-  {
-   "t": "2026-12-08T00:40:46+00:00",
    "msg": "Holding 5 trades (max 5). Watching them."
   }
  ]
