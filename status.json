@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T02:55:32+00:00",
+ "updated": "2026-12-10T04:47:53+00:00",
  "mode": "PAPER",
  "settings": {
   "stop_loss": 5,
@@ -7,9 +7,9 @@
   "per_trade": 10,
   "max_trades": 5
  },
- "equity": 89915.23,
+ "equity": 90624.83,
  "last_equity": 89687.58293537573,
- "cash": 43845.73,
+ "cash": 52256.58,
  "market_open": false,
  "positions": [
   {
@@ -25,19 +25,19 @@
    "symbol": "PAXGUSD",
    "qty": 2.391413683,
    "entry": 3758.7,
-   "price": 3741.1,
-   "value": 8946.517729,
-   "pl": -42.088881,
-   "pct": -0.468
+   "price": 3783.3,
+   "value": 9047.435387,
+   "pl": 58.828777,
+   "pct": 0.654
   },
   {
    "symbol": "SUSHIUSD",
-   "qty": 74800.215327027,
+   "qty": 10876.234327027,
    "entry": 0.119020929,
-   "price": 0.1239,
-   "value": 9267.746679,
-   "pl": 364.955561,
-   "pct": 4.099
+   "price": 0.13475,
+   "value": 1465.572576,
+   "pl": 171.073062,
+   "pct": 13.215
   }
  ],
  "trade_count": 109,
@@ -326,6 +326,13 @@
  "history": [],
  "closed": [
   {
+   "symbol": "SUSHIUSD",
+   "pl": 1176.54,
+   "pct": 13.21,
+   "reason": "take-profit",
+   "t": "2026-12-10T04:47:52+00:00"
+  },
+  {
    "symbol": "XTZUSD",
    "pl": -620.65,
    "pct": -6.94,
@@ -411,11 +418,23 @@
   }
  ],
  "totals": {
-  "closed": 12,
-  "wins": 0,
-  "realized": -8174.0
+  "closed": 13,
+  "wins": 1,
+  "realized": -6997.46
  },
  "log": [
+  {
+   "t": "2026-12-10T04:47:53+00:00",
+   "msg": "Holding 5 trades (max 5). Watching them."
+  },
+  {
+   "t": "2026-12-10T04:47:52+00:00",
+   "msg": "\ud83d\udcb0 SOLD SUSHIUSD - take-profit (+13.2%), profit/loss $1,176.54"
+  },
+  {
+   "t": "2026-12-10T04:47:52+00:00",
+   "msg": "\u2014 Account $90,827.73 (+1.27% today) | stock market closed"
+  },
   {
    "t": "2026-12-10T02:55:32+00:00",
    "msg": "Holding 5 trades (max 5). Watching them."
@@ -723,18 +742,6 @@
   {
    "t": "2026-12-08T00:40:46+00:00",
    "msg": "Holding 5 trades (max 5). Watching them."
-  },
-  {
-   "t": "2026-12-08T00:40:45+00:00",
-   "msg": "\u2014 Account $89,675.56 (+0.30% today) | stock market closed"
-  },
-  {
-   "t": "2026-12-07T23:42:38+00:00",
-   "msg": "Holding 5 trades (max 5). Watching them."
-  },
-  {
-   "t": "2026-12-07T23:42:37+00:00",
-   "msg": "\u2014 Account $89,557.46 (+0.17% today) | stock market closed"
   }
  ]
 }
