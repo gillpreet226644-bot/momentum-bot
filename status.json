@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T10:47:32+00:00",
+ "updated": "2026-12-10T12:24:11+00:00",
  "mode": "PAPER",
  "settings": {
   "stop_loss": 5,
@@ -7,7 +7,7 @@
   "per_trade": 10,
   "max_trades": 5
  },
- "equity": 90496.25,
+ "equity": 90438.04,
  "last_equity": 89906.67230831164,
  "cash": 53684.55,
  "market_open": false,
@@ -25,10 +25,10 @@
    "symbol": "PAXGUSD",
    "qty": 2.391413683,
    "entry": 3758.7,
-   "price": 3759.7,
-   "value": 8990.998024,
-   "pl": 2.391414,
-   "pct": 0.027
+   "price": 3735.36,
+   "value": 8932.791015,
+   "pl": -55.815595,
+   "pct": -0.621
   }
  ],
  "trade_count": 110,
@@ -415,6 +415,14 @@
  },
  "log": [
   {
+   "t": "2026-12-10T12:24:11+00:00",
+   "msg": "No good movers right now. Waiting."
+  },
+  {
+   "t": "2026-12-10T12:24:11+00:00",
+   "msg": "\u2014 Account $90,438.04 (+0.59% today) | stock market closed"
+  },
+  {
    "t": "2026-12-10T10:47:32+00:00",
    "msg": "No good movers right now. Waiting."
   },
@@ -724,14 +732,6 @@
   },
   {
    "t": "2026-12-08T05:33:51+00:00",
-   "msg": "Holding 5 trades (max 5). Watching them."
-  },
-  {
-   "t": "2026-12-08T05:33:50+00:00",
-   "msg": "\u2014 Account $89,658.33 (+0.28% today) | stock market closed"
-  },
-  {
-   "t": "2026-12-08T04:29:48+00:00",
    "msg": "Holding 5 trades (max 5). Watching them."
   }
  ]
