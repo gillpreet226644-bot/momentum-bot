@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T12:16:46+00:00",
+ "updated": "2026-12-12T05:58:58+00:00",
  "mode": "PAPER",
  "settings": {
   "stop_loss": 5,
@@ -7,41 +7,48 @@
   "per_trade": 10,
   "max_trades": 5
  },
- "equity": 90022.95,
+ "equity": 89475.52,
  "last_equity": 89887.22966730519,
- "cash": 44685.77,
+ "cash": 44738.43,
  "market_open": false,
  "positions": [
   {
    "symbol": "BATUSD",
-   "qty": 80386.3920096,
-   "entry": 0.057353853,
-   "price": 0.057917538,
-   "value": 4655.781914,
-   "pl": 45.312603,
-   "pct": 0.983
+   "qty": 154864.865123641,
+   "entry": 0.057668161,
+   "price": 0.05503,
+   "value": 8522.213528,
+   "pl": -408.558447,
+   "pct": -4.575
   },
   {
    "symbol": "CRVUSD",
    "qty": 68805.863083876,
    "entry": 0.129317293,
-   "price": 0.127723,
-   "value": 8788.091251,
-   "pl": -109.696706,
-   "pct": -1.233
+   "price": 0.125259,
+   "value": 8618.553604,
+   "pl": -279.234353,
+   "pct": -3.138
   },
   {
    "symbol": "PAXGUSD",
    "qty": 2.391413683,
    "entry": 3758.7,
-   "price": 3693.16,
-   "value": 8831.873358,
-   "pl": -156.733252,
-   "pct": -1.744
+   "price": 3727.1,
+   "value": 8913.037938,
+   "pl": -75.568672,
+   "pct": -0.8410000000000001
   }
  ],
- "trade_count": 110,
+ "trade_count": 111,
  "orders": [
+  {
+   "symbol": "BAT/USD",
+   "side": "buy",
+   "qty": 155131.586659633,
+   "price": 0.057667997,
+   "t": "2026-12-11T12:16:46.956911Z"
+  },
   {
    "symbol": "SUSHI/USD",
    "side": "sell",
@@ -314,13 +321,6 @@
    "qty": 24.0,
    "price": 270.34,
    "t": "2026-11-18T19:54:57.098698Z"
-  },
-  {
-   "symbol": "META",
-   "side": "sell",
-   "qty": 10.0,
-   "price": 616.26,
-   "t": "2026-11-18T18:53:41.472881Z"
   }
  ],
  "history": [],
@@ -423,6 +423,14 @@
   "realized": -6997.46
  },
  "log": [
+  {
+   "t": "2026-12-12T05:58:58+00:00",
+   "msg": "Holding 5 trades (max 5). Watching them."
+  },
+  {
+   "t": "2026-12-12T05:58:58+00:00",
+   "msg": "\u2014 Account $89,475.52 (-0.46% today) | stock market closed"
+  },
   {
    "t": "2026-12-11T12:16:46+00:00",
    "msg": "\ud83d\uded2 BOUGHT BAT/USD (~$8,999) - up 4.7% today at $0.05792"
@@ -734,14 +742,6 @@
   {
    "t": "2026-12-08T17:32:14+00:00",
    "msg": "\u2014 Account $89,759.31 (+0.26% today) | stock market OPEN"
-  },
-  {
-   "t": "2026-12-08T16:28:05+00:00",
-   "msg": "Holding 5 trades (max 5). Watching them."
-  },
-  {
-   "t": "2026-12-08T16:28:05+00:00",
-   "msg": "\u2014 Account $89,865.27 (+0.38% today) | stock market OPEN"
   }
  ]
 }
