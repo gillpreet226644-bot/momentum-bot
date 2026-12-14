@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T01:21:31+00:00",
+ "updated": "2026-12-14T16:02:45+00:00",
  "mode": "PAPER",
  "settings": {
   "stop_loss": 5,
@@ -7,10 +7,10 @@
   "per_trade": 10,
   "max_trades": 5
  },
- "equity": 89866.86,
+ "equity": 89584.63,
  "last_equity": 89467.95820244821,
  "cash": 44738.43,
- "market_open": false,
+ "market_open": true,
  "positions": [
   {
    "symbol": "BATUSD",
@@ -25,19 +25,19 @@
    "symbol": "CRVUSD",
    "qty": 68805.863083876,
    "entry": 0.129317293,
-   "price": 0.1266,
-   "value": 8710.822266,
-   "pl": -186.965691,
-   "pct": -2.101
+   "price": 0.1255,
+   "value": 8635.135817,
+   "pl": -262.65214,
+   "pct": -2.952
   },
   {
    "symbol": "PAXGUSD",
    "qty": 2.391413683,
    "entry": 3758.7,
-   "price": 3727.18,
-   "value": 8913.229251,
-   "pl": -75.377359,
-   "pct": -0.839
+   "price": 3640.81,
+   "value": 8706.682851,
+   "pl": -281.923759,
+   "pct": -3.136
   }
  ],
  "trade_count": 111,
@@ -424,6 +424,14 @@
  },
  "log": [
   {
+   "t": "2026-12-14T16:02:45+00:00",
+   "msg": "Holding 5 trades (max 5). Watching them."
+  },
+  {
+   "t": "2026-12-14T16:02:44+00:00",
+   "msg": "\u2014 Account $89,584.63 (+0.13% today) | stock market OPEN"
+  },
+  {
    "t": "2026-12-14T01:21:31+00:00",
    "msg": "Holding 5 trades (max 5). Watching them."
   },
@@ -734,14 +742,6 @@
   {
    "t": "2026-12-08T21:33:21+00:00",
    "msg": "\u2014 Account $89,639.04 (+0.13% today) | stock market closed"
-  },
-  {
-   "t": "2026-12-08T20:35:41+00:00",
-   "msg": "Holding 5 trades (max 5). Watching them."
-  },
-  {
-   "t": "2026-12-08T20:35:41+00:00",
-   "msg": "\u2014 Account $89,631.27 (+0.12% today) | stock market OPEN"
   }
  ]
 }
