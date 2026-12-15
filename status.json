@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T16:02:45+00:00",
+ "updated": "2026-12-15T12:37:48+00:00",
  "mode": "PAPER",
  "settings": {
   "stop_loss": 5,
@@ -7,41 +7,48 @@
   "per_trade": 10,
   "max_trades": 5
  },
- "equity": 89584.63,
- "last_equity": 89467.95820244821,
- "cash": 44738.43,
- "market_open": true,
+ "equity": 89444.65,
+ "last_equity": 88714.89550001355,
+ "cash": 44074.4,
+ "market_open": false,
  "positions": [
   {
    "symbol": "BATUSD",
    "qty": 154864.865123641,
    "entry": 0.05766949,
-   "price": 0.05696,
-   "value": 8821.102717,
-   "pl": -109.875074,
-   "pct": -1.23
-  },
-  {
-   "symbol": "CRVUSD",
-   "qty": 68805.863083876,
-   "entry": 0.129317293,
-   "price": 0.1255,
-   "value": 8635.135817,
-   "pl": -262.65214,
-   "pct": -2.952
+   "price": 0.056415,
+   "value": 8736.701366,
+   "pl": -194.276425,
+   "pct": -2.175
   },
   {
    "symbol": "PAXGUSD",
    "qty": 2.391413683,
    "entry": 3758.7,
-   "price": 3640.81,
-   "value": 8706.682851,
-   "pl": -281.923759,
-   "pct": -3.136
+   "price": 3706.94,
+   "value": 8864.827038,
+   "pl": -123.779572,
+   "pct": -1.377
+  },
+  {
+   "symbol": "YFIUSD",
+   "qty": 1.187579563,
+   "entry": 1302.88657206,
+   "price": 1423.42,
+   "value": 1690.424502,
+   "pl": 143.143036,
+   "pct": 9.251
   }
  ],
- "trade_count": 111,
+ "trade_count": 112,
  "orders": [
+  {
+   "symbol": "CRV/USD",
+   "side": "sell",
+   "qty": 68805.863083876,
+   "price": 0.120611478,
+   "t": "2026-12-15T12:37:47.759128719Z"
+  },
   {
    "symbol": "BAT/USD",
    "side": "buy",
@@ -314,17 +321,17 @@
    "qty": 36.0,
    "price": 266.306945,
    "t": "2026-11-18T20:21:02.234466Z"
-  },
-  {
-   "symbol": "IWM",
-   "side": "buy",
-   "qty": 24.0,
-   "price": 270.34,
-   "t": "2026-11-18T19:54:57.098698Z"
   }
  ],
  "history": [],
  "closed": [
+  {
+   "symbol": "CRVUSD",
+   "pl": -463.94,
+   "pct": -5.21,
+   "reason": "stop-loss",
+   "t": "2026-12-15T12:37:46+00:00"
+  },
   {
    "symbol": "SUSHIUSD",
    "pl": 1176.54,
@@ -418,11 +425,27 @@
   }
  ],
  "totals": {
-  "closed": 13,
+  "closed": 14,
   "wins": 1,
-  "realized": -6997.46
+  "realized": -7461.4
  },
  "log": [
+  {
+   "t": "2026-12-15T12:37:48+00:00",
+   "msg": "\ud83d\uded2 BOUGHT YFI/USD (~$8,946) - up 8.9% today at $1,423"
+  },
+  {
+   "t": "2026-12-15T12:37:48+00:00",
+   "msg": "Top movers: YFI/USD +8.9%, ADA/USD +5.0%, SHIB/USD +4.0%, DOT/USD +3.4%, ONDO/USD +3.2%"
+  },
+  {
+   "t": "2026-12-15T12:37:46+00:00",
+   "msg": "\ud83d\udcb0 SOLD CRVUSD - stop-loss (-5.2%), profit/loss $-463.94"
+  },
+  {
+   "t": "2026-12-15T12:37:46+00:00",
+   "msg": "\u2014 Account $89,457.08 (+0.84% today) | stock market closed"
+  },
   {
    "t": "2026-12-14T16:02:45+00:00",
    "msg": "Holding 5 trades (max 5). Watching them."
@@ -726,22 +749,6 @@
   {
    "t": "2026-12-08T23:40:36+00:00",
    "msg": "\u2014 Account $89,622.87 (+0.11% today) | stock market closed"
-  },
-  {
-   "t": "2026-12-08T22:35:24+00:00",
-   "msg": "Holding 5 trades (max 5). Watching them."
-  },
-  {
-   "t": "2026-12-08T22:35:23+00:00",
-   "msg": "\u2014 Account $89,718.48 (+0.22% today) | stock market closed"
-  },
-  {
-   "t": "2026-12-08T21:33:21+00:00",
-   "msg": "Holding 5 trades (max 5). Watching them."
-  },
-  {
-   "t": "2026-12-08T21:33:21+00:00",
-   "msg": "\u2014 Account $89,639.04 (+0.13% today) | stock market closed"
   }
  ]
 }
