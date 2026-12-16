@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T06:08:09+00:00",
+ "updated": "2026-12-16T17:15:27+00:00",
  "mode": "PAPER",
  "settings": {
   "stop_loss": 5,
@@ -7,37 +7,37 @@
   "per_trade": 10,
   "max_trades": 5
  },
- "equity": 89404.8,
- "last_equity": 88714.89550001355,
+ "equity": 88817.28,
+ "last_equity": 89321.71120121873,
  "cash": 44091.58,
- "market_open": false,
+ "market_open": true,
  "positions": [
   {
    "symbol": "BATUSD",
    "qty": 154864.865123641,
    "entry": 0.05766949,
-   "price": 0.0564581,
-   "value": 8743.376042,
-   "pl": -187.601749,
-   "pct": -2.101
+   "price": 0.0562835,
+   "value": 8716.336636,
+   "pl": -214.641155,
+   "pct": -2.403
   },
   {
    "symbol": "PAXGUSD",
    "qty": 2.391413683,
    "entry": 3758.7,
-   "price": 3682.346,
-   "value": 8806.01261,
-   "pl": -182.594,
-   "pct": -2.031
+   "price": 3590.04,
+   "value": 8585.270779,
+   "pl": -403.335831,
+   "pct": -4.487
   },
   {
    "symbol": "YFIUSD",
    "qty": 6.78160735,
-   "entry": 1314.775458548,
-   "price": 1338.9974,
-   "value": 9080.554609,
-   "pl": 164.263696,
-   "pct": 1.8419999999999999
+   "entry": 1314.804046301,
+   "price": 1288.9,
+   "value": 8740.813713,
+   "pl": -175.671071,
+   "pct": -1.97
   }
  ],
  "trade_count": 113,
@@ -431,6 +431,14 @@
  },
  "log": [
   {
+   "t": "2026-12-16T17:15:27+00:00",
+   "msg": "Holding 5 trades (max 5). Watching them."
+  },
+  {
+   "t": "2026-12-16T17:15:26+00:00",
+   "msg": "\u2014 Account $88,817.28 (-0.56% today) | stock market OPEN"
+  },
+  {
    "t": "2026-12-16T06:08:09+00:00",
    "msg": "Holding 5 trades (max 5). Watching them."
   },
@@ -741,14 +749,6 @@
   {
    "t": "2026-12-09T02:10:16+00:00",
    "msg": "\u2014 Account $89,681.34 (+0.17% today) | stock market closed"
-  },
-  {
-   "t": "2026-12-09T00:44:12+00:00",
-   "msg": "Holding 5 trades (max 5). Watching them."
-  },
-  {
-   "t": "2026-12-09T00:44:12+00:00",
-   "msg": "\u2014 Account $89,731.63 (+0.23% today) | stock market closed"
   }
  ]
 }
