@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T12:37:48+00:00",
+ "updated": "2026-12-16T06:08:09+00:00",
  "mode": "PAPER",
  "settings": {
   "stop_loss": 5,
@@ -7,47 +7,54 @@
   "per_trade": 10,
   "max_trades": 5
  },
- "equity": 89444.65,
+ "equity": 89404.8,
  "last_equity": 88714.89550001355,
- "cash": 44074.4,
+ "cash": 44091.58,
  "market_open": false,
  "positions": [
   {
    "symbol": "BATUSD",
    "qty": 154864.865123641,
    "entry": 0.05766949,
-   "price": 0.056415,
-   "value": 8736.701366,
-   "pl": -194.276425,
-   "pct": -2.175
+   "price": 0.0564581,
+   "value": 8743.376042,
+   "pl": -187.601749,
+   "pct": -2.101
   },
   {
    "symbol": "PAXGUSD",
    "qty": 2.391413683,
    "entry": 3758.7,
-   "price": 3706.94,
-   "value": 8864.827038,
-   "pl": -123.779572,
-   "pct": -1.377
+   "price": 3682.346,
+   "value": 8806.01261,
+   "pl": -182.594,
+   "pct": -2.031
   },
   {
    "symbol": "YFIUSD",
-   "qty": 1.187579563,
-   "entry": 1302.88657206,
-   "price": 1423.42,
-   "value": 1690.424502,
-   "pl": 143.143036,
-   "pct": 9.251
+   "qty": 6.78160735,
+   "entry": 1314.775458548,
+   "price": 1338.9974,
+   "value": 9080.554609,
+   "pl": 164.263696,
+   "pct": 1.8419999999999999
   }
  ],
- "trade_count": 112,
+ "trade_count": 113,
  "orders": [
+  {
+   "symbol": "YFI/USD",
+   "side": "buy",
+   "qty": 6.790946689,
+   "price": 1314.773372368,
+   "t": "2026-12-15T12:37:52.136663Z"
+  },
   {
    "symbol": "CRV/USD",
    "side": "sell",
    "qty": 68805.863083876,
    "price": 0.120611478,
-   "t": "2026-12-15T12:37:47.759128719Z"
+   "t": "2026-12-15T12:37:47.759129Z"
   },
   {
    "symbol": "BAT/USD",
@@ -314,13 +321,6 @@
    "qty": 15.0,
    "price": 614.766666,
    "t": "2026-11-18T20:50:54.663899Z"
-  },
-  {
-   "symbol": "AMZN",
-   "side": "sell",
-   "qty": 36.0,
-   "price": 266.306945,
-   "t": "2026-11-18T20:21:02.234466Z"
   }
  ],
  "history": [],
@@ -430,6 +430,14 @@
   "realized": -7461.4
  },
  "log": [
+  {
+   "t": "2026-12-16T06:08:09+00:00",
+   "msg": "Holding 5 trades (max 5). Watching them."
+  },
+  {
+   "t": "2026-12-16T06:08:08+00:00",
+   "msg": "\u2014 Account $89,404.80 (+0.78% today) | stock market closed"
+  },
   {
    "t": "2026-12-15T12:37:48+00:00",
    "msg": "\ud83d\uded2 BOUGHT YFI/USD (~$8,946) - up 8.9% today at $1,423"
@@ -741,14 +749,6 @@
   {
    "t": "2026-12-09T00:44:12+00:00",
    "msg": "\u2014 Account $89,731.63 (+0.23% today) | stock market closed"
-  },
-  {
-   "t": "2026-12-08T23:40:37+00:00",
-   "msg": "Holding 5 trades (max 5). Watching them."
-  },
-  {
-   "t": "2026-12-08T23:40:36+00:00",
-   "msg": "\u2014 Account $89,622.87 (+0.11% today) | stock market closed"
   }
  ]
 }
