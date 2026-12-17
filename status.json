@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T16:53:05+00:00",
+ "updated": "2026-12-17T20:58:40+00:00",
  "mode": "PAPER",
  "settings": {
   "stop_loss": 5,
@@ -7,37 +7,37 @@
   "per_trade": 10,
   "max_trades": 5
  },
- "equity": 90242.19,
+ "equity": 90914.84,
  "last_equity": 89179.84278376692,
- "cash": 44091.58,
+ "cash": 52266.16,
  "market_open": true,
  "positions": [
   {
    "symbol": "BATUSD",
    "qty": 154864.865123641,
    "entry": 0.05766949,
-   "price": 0.059951,
-   "value": 9284.303529,
-   "pl": 353.325738,
-   "pct": 3.956
+   "price": 0.062169,
+   "value": 9627.7938,
+   "pl": 696.816009,
+   "pct": 7.8020000000000005
   },
   {
    "symbol": "PAXGUSD",
    "qty": 2.391413683,
    "entry": 3758.7,
-   "price": 3677.59,
-   "value": 8794.639046,
-   "pl": -193.967564,
-   "pct": -2.158
+   "price": 3707.45,
+   "value": 8866.046659,
+   "pl": -122.559951,
+   "pct": -1.3639999999999999
   },
   {
    "symbol": "YFIUSD",
-   "qty": 6.78160735,
+   "qty": 1.009438152,
    "entry": 1314.804046301,
-   "price": 1384.39,
-   "value": 9388.389399,
-   "pl": 471.904615,
-   "pct": 5.292
+   "price": 1457.8,
+   "value": 1471.558938,
+   "pl": 144.345571,
+   "pct": 10.876
   }
  ],
  "trade_count": 113,
@@ -326,6 +326,13 @@
  "history": [],
  "closed": [
   {
+   "symbol": "YFIUSD",
+   "pl": 969.74,
+   "pct": 10.88,
+   "reason": "take-profit",
+   "t": "2026-12-17T20:58:39+00:00"
+  },
+  {
    "symbol": "CRVUSD",
    "pl": -463.94,
    "pct": -5.21,
@@ -425,11 +432,23 @@
   }
  ],
  "totals": {
-  "closed": 14,
-  "wins": 1,
-  "realized": -7461.4
+  "closed": 15,
+  "wins": 2,
+  "realized": -6491.66
  },
  "log": [
+  {
+   "t": "2026-12-17T20:58:40+00:00",
+   "msg": "Holding 5 trades (max 5). Watching them."
+  },
+  {
+   "t": "2026-12-17T20:58:39+00:00",
+   "msg": "\ud83d\udcb0 SOLD YFIUSD - take-profit (+10.9%), profit/loss $969.74"
+  },
+  {
+   "t": "2026-12-17T20:58:39+00:00",
+   "msg": "\u2014 Account $91,154.93 (+2.21% today) | stock market OPEN"
+  },
   {
    "t": "2026-12-17T16:53:05+00:00",
    "msg": "Holding 5 trades (max 5). Watching them."
@@ -737,18 +756,6 @@
   {
    "t": "2026-12-09T10:53:32+00:00",
    "msg": "Holding 5 trades (max 5). Watching them."
-  },
-  {
-   "t": "2026-12-09T10:53:31+00:00",
-   "msg": "\u2014 Account $89,751.43 (+0.07% today) | stock market closed"
-  },
-  {
-   "t": "2026-12-09T09:01:47+00:00",
-   "msg": "Holding 5 trades (max 5). Watching them."
-  },
-  {
-   "t": "2026-12-09T09:01:46+00:00",
-   "msg": "\u2014 Account $89,653.34 (-0.04% today) | stock market closed"
   }
  ]
 }
