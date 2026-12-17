@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T10:28:00+00:00",
+ "updated": "2026-12-17T16:53:05+00:00",
  "mode": "PAPER",
  "settings": {
   "stop_loss": 5,
@@ -7,10 +7,10 @@
   "per_trade": 10,
   "max_trades": 5
  },
- "equity": 90156.15,
+ "equity": 90242.19,
  "last_equity": 89179.84278376692,
  "cash": 44091.58,
- "market_open": false,
+ "market_open": true,
  "positions": [
   {
    "symbol": "BATUSD",
@@ -25,10 +25,10 @@
    "symbol": "PAXGUSD",
    "qty": 2.391413683,
    "entry": 3758.7,
-   "price": 3641.61,
-   "value": 8708.595982,
-   "pl": -280.010628,
-   "pct": -3.115
+   "price": 3677.59,
+   "value": 8794.639046,
+   "pl": -193.967564,
+   "pct": -2.158
   },
   {
    "symbol": "YFIUSD",
@@ -431,6 +431,14 @@
  },
  "log": [
   {
+   "t": "2026-12-17T16:53:05+00:00",
+   "msg": "Holding 5 trades (max 5). Watching them."
+  },
+  {
+   "t": "2026-12-17T16:53:04+00:00",
+   "msg": "\u2014 Account $90,242.19 (+1.19% today) | stock market OPEN"
+  },
+  {
    "t": "2026-12-17T10:28:00+00:00",
    "msg": "Holding 5 trades (max 5). Watching them."
   },
@@ -741,14 +749,6 @@
   {
    "t": "2026-12-09T09:01:46+00:00",
    "msg": "\u2014 Account $89,653.34 (-0.04% today) | stock market closed"
-  },
-  {
-   "t": "2026-12-09T06:53:15+00:00",
-   "msg": "Holding 5 trades (max 5). Watching them."
-  },
-  {
-   "t": "2026-12-09T06:53:14+00:00",
-   "msg": "\u2014 Account $89,696.96 (+0.19% today) | stock market closed"
   }
  ]
 }
