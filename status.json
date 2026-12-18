@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T11:48:17+00:00",
+ "updated": "2026-12-18T17:01:43+00:00",
  "mode": "PAPER",
  "settings": {
   "stop_loss": 5,
@@ -7,10 +7,10 @@
   "per_trade": 10,
   "max_trades": 5
  },
- "equity": 90587.83,
+ "equity": 90597.63,
  "last_equity": 91218.39495886229,
  "cash": 44652.06,
- "market_open": false,
+ "market_open": true,
  "positions": [
   {
    "symbol": "BATUSD",
@@ -25,10 +25,10 @@
    "symbol": "PAXGUSD",
    "qty": 2.391413683,
    "entry": 3758.7,
-   "price": 3646.79,
-   "value": 8720.983505,
-   "pl": -267.623105,
-   "pct": -2.9770000000000003
+   "price": 3650.89,
+   "value": 8730.788301,
+   "pl": -257.818309,
+   "pct": -2.868
   },
   {
    "symbol": "TRUMPUSD",
@@ -438,6 +438,14 @@
  },
  "log": [
   {
+   "t": "2026-12-18T17:01:43+00:00",
+   "msg": "Holding 5 trades (max 5). Watching them."
+  },
+  {
+   "t": "2026-12-18T17:01:43+00:00",
+   "msg": "\u2014 Account $90,597.63 (-0.68% today) | stock market OPEN"
+  },
+  {
    "t": "2026-12-18T11:48:17+00:00",
    "msg": "Holding 5 trades (max 5). Watching them."
   },
@@ -748,14 +756,6 @@
   {
    "t": "2026-12-09T18:52:47+00:00",
    "msg": "\u2014 Account $89,761.93 (+0.08% today) | stock market OPEN"
-  },
-  {
-   "t": "2026-12-09T17:52:03+00:00",
-   "msg": "Holding 5 trades (max 5). Watching them."
-  },
-  {
-   "t": "2026-12-09T17:52:02+00:00",
-   "msg": "\u2014 Account $89,678.95 (-0.01% today) | stock market OPEN"
   }
  ]
 }
