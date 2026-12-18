@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T00:25:32+00:00",
+ "updated": "2026-12-18T05:49:21+00:00",
  "mode": "PAPER",
  "settings": {
   "stop_loss": 5,
@@ -7,7 +7,7 @@
   "per_trade": 10,
   "max_trades": 5
  },
- "equity": 91341.05,
+ "equity": 91316.9,
  "last_equity": 89179.84278376692,
  "cash": 44652.06,
  "market_open": false,
@@ -25,10 +25,10 @@
    "symbol": "PAXGUSD",
    "qty": 2.391413683,
    "entry": 3758.7,
-   "price": 3686.3,
-   "value": 8815.46826,
-   "pl": -173.13835,
-   "pct": -1.926
+   "price": 3676.2,
+   "value": 8791.314981,
+   "pl": -197.291629,
+   "pct": -2.1950000000000003
   },
   {
    "symbol": "TRUMPUSD",
@@ -47,7 +47,7 @@
    "side": "buy",
    "qty": 11678.764248691,
    "price": 0.77352741,
-   "t": "2026-12-18T00:25:33.024595249Z"
+   "t": "2026-12-18T00:25:33.024595Z"
   },
   {
    "symbol": "YFI/USD",
@@ -438,6 +438,14 @@
  },
  "log": [
   {
+   "t": "2026-12-18T05:49:21+00:00",
+   "msg": "Holding 5 trades (max 5). Watching them."
+  },
+  {
+   "t": "2026-12-18T05:49:21+00:00",
+   "msg": "\u2014 Account $91,316.90 (+2.40% today) | stock market closed"
+  },
+  {
    "t": "2026-12-18T00:25:32+00:00",
    "msg": "\ud83d\uded2 BOUGHT TRUMP/USD (~$9,094) - up 6.6% today at $0.8095"
   },
@@ -748,14 +756,6 @@
   {
    "t": "2026-12-09T16:13:13+00:00",
    "msg": "\u2014 Account $89,775.73 (+0.10% today) | stock market OPEN"
-  },
-  {
-   "t": "2026-12-09T14:27:26+00:00",
-   "msg": "Holding 5 trades (max 5). Watching them."
-  },
-  {
-   "t": "2026-12-09T14:27:26+00:00",
-   "msg": "\u2014 Account $89,674.12 (-0.02% today) | stock market closed"
   }
  ]
 }
