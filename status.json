@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T17:01:43+00:00",
+ "updated": "2026-12-18T21:06:06+00:00",
  "mode": "PAPER",
  "settings": {
   "stop_loss": 5,
@@ -7,28 +7,19 @@
   "per_trade": 10,
   "max_trades": 5
  },
- "equity": 90597.63,
+ "equity": 90521.28,
  "last_equity": 91218.39495886229,
- "cash": 44652.06,
- "market_open": true,
+ "cash": 54339.41,
+ "market_open": false,
  "positions": [
-  {
-   "symbol": "BATUSD",
-   "qty": 154864.865123641,
-   "entry": 0.05766949,
-   "price": 0.062985,
-   "value": 9754.16353,
-   "pl": 823.185739,
-   "pct": 9.217
-  },
   {
    "symbol": "PAXGUSD",
    "qty": 2.391413683,
    "entry": 3758.7,
-   "price": 3650.89,
-   "value": 8730.788301,
-   "pl": -257.818309,
-   "pct": -2.868
+   "price": 3646.9,
+   "value": 8721.246561,
+   "pl": -267.360049,
+   "pct": -2.9739999999999998
   },
   {
    "symbol": "TRUMPUSD",
@@ -40,8 +31,15 @@
    "pct": -2.662
   }
  ],
- "trade_count": 115,
+ "trade_count": 116,
  "orders": [
+  {
+   "symbol": "BAT/USD",
+   "side": "sell",
+   "qty": 154864.865123641,
+   "price": 0.062661704,
+   "t": "2026-12-18T21:06:06.076186681Z"
+  },
   {
    "symbol": "TRUMP/USD",
    "side": "buy",
@@ -314,17 +312,17 @@
    "qty": 6670.394689568,
    "price": 1.43484,
    "t": "2026-11-19T14:58:14.796135Z"
-  },
-  {
-   "symbol": "YFI/USD",
-   "side": "sell",
-   "qty": 5.533998479,
-   "price": 1678.465657832,
-   "t": "2026-11-19T14:51:26.067382Z"
   }
  ],
  "history": [],
  "closed": [
+  {
+   "symbol": "BATUSD",
+   "pl": 1008.23,
+   "pct": 11.29,
+   "reason": "take-profit",
+   "t": "2026-12-18T21:06:05+00:00"
+  },
   {
    "symbol": "YFIUSD",
    "pl": 969.74,
@@ -432,11 +430,23 @@
   }
  ],
  "totals": {
-  "closed": 15,
-  "wins": 2,
-  "realized": -6491.66
+  "closed": 16,
+  "wins": 3,
+  "realized": -5483.43
  },
  "log": [
+  {
+   "t": "2026-12-18T21:06:06+00:00",
+   "msg": "Holding 5 trades (max 5). Watching them."
+  },
+  {
+   "t": "2026-12-18T21:06:05+00:00",
+   "msg": "\ud83d\udcb0 SOLD BATUSD - take-profit (+11.3%), profit/loss $1,008.23"
+  },
+  {
+   "t": "2026-12-18T21:06:05+00:00",
+   "msg": "\u2014 Account $90,773.14 (-0.49% today) | stock market closed"
+  },
   {
    "t": "2026-12-18T17:01:43+00:00",
    "msg": "Holding 5 trades (max 5). Watching them."
@@ -744,18 +754,6 @@
   {
    "t": "2026-12-09T20:10:55+00:00",
    "msg": "Holding 5 trades (max 5). Watching them."
-  },
-  {
-   "t": "2026-12-09T20:10:54+00:00",
-   "msg": "\u2014 Account $89,525.25 (-0.18% today) | stock market OPEN"
-  },
-  {
-   "t": "2026-12-09T18:52:48+00:00",
-   "msg": "Holding 5 trades (max 5). Watching them."
-  },
-  {
-   "t": "2026-12-09T18:52:47+00:00",
-   "msg": "\u2014 Account $89,761.93 (+0.08% today) | stock market OPEN"
   }
  ]
 }
