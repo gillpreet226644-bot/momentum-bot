@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T05:40:14+00:00",
+ "updated": "2026-12-19T11:03:09+00:00",
  "mode": "PAPER",
  "settings": {
   "stop_loss": 5,
@@ -7,8 +7,8 @@
   "per_trade": 10,
   "max_trades": 5
  },
- "equity": 90989.96,
- "last_equity": 91218.39495886229,
+ "equity": 90907.15,
+ "last_equity": 91015.70632270952,
  "cash": 45412.68,
  "market_open": false,
  "positions": [
@@ -16,19 +16,19 @@
    "symbol": "BCHUSD",
    "qty": 47.566105856,
    "entry": 187.257163118,
-   "price": 187.1,
-   "value": 8899.618406,
-   "pl": -7.475637,
-   "pct": -0.084
+   "price": 185.433,
+   "value": 8820.325707,
+   "pl": -86.768336,
+   "pct": -0.9740000000000001
   },
   {
    "symbol": "PAXGUSD",
    "qty": 2.391413683,
    "entry": 3758.7,
-   "price": 3652.52,
-   "value": 8734.686305,
-   "pl": -253.920305,
-   "pct": -2.825
+   "price": 3651.05,
+   "value": 8731.170927,
+   "pl": -257.435683,
+   "pct": -2.864
   },
   {
    "symbol": "TRUMPUSD",
@@ -47,7 +47,7 @@
    "side": "buy",
    "qty": 47.670982017,
    "price": 187.257163118,
-   "t": "2026-12-19T05:40:14.105478962Z"
+   "t": "2026-12-19T05:40:14.105479Z"
   },
   {
    "symbol": "BAT/USD",
@@ -445,6 +445,14 @@
  },
  "log": [
   {
+   "t": "2026-12-19T11:03:09+00:00",
+   "msg": "Holding 5 trades (max 5). Watching them."
+  },
+  {
+   "t": "2026-12-19T11:03:08+00:00",
+   "msg": "\u2014 Account $90,907.15 (-0.12% today) | stock market closed"
+  },
+  {
    "t": "2026-12-19T05:40:14+00:00",
    "msg": "\ud83d\uded2 BOUGHT BCH/USD (~$9,102) - up 4.7% today at $187.1"
   },
@@ -755,14 +763,6 @@
   {
    "t": "2026-12-10T00:57:37+00:00",
    "msg": "\u2014 Account $90,137.41 (+0.50% today) | stock market closed"
-  },
-  {
-   "t": "2026-12-09T23:44:19+00:00",
-   "msg": "Holding 5 trades (max 5). Watching them."
-  },
-  {
-   "t": "2026-12-09T23:44:18+00:00",
-   "msg": "\u2014 Account $90,178.64 (+0.55% today) | stock market closed"
   }
  ]
 }
