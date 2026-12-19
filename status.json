@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T00:28:21+00:00",
+ "updated": "2026-12-19T05:40:14+00:00",
  "mode": "PAPER",
  "settings": {
   "stop_loss": 5,
@@ -7,32 +7,48 @@
   "per_trade": 10,
   "max_trades": 5
  },
- "equity": 90434.47,
+ "equity": 90989.96,
  "last_equity": 91218.39495886229,
- "cash": 54339.41,
+ "cash": 45412.68,
  "market_open": false,
  "positions": [
+  {
+   "symbol": "BCHUSD",
+   "qty": 47.566105856,
+   "entry": 187.257163118,
+   "price": 187.1,
+   "value": 8899.618406,
+   "pl": -7.475637,
+   "pct": -0.084
+  },
   {
    "symbol": "PAXGUSD",
    "qty": 2.391413683,
    "entry": 3758.7,
-   "price": 3610.6,
-   "value": 8634.438244,
-   "pl": -354.168366,
-   "pct": -3.94
+   "price": 3652.52,
+   "value": 8734.686305,
+   "pl": -253.920305,
+   "pct": -2.825
   },
   {
    "symbol": "TRUMPUSD",
    "qty": 11657.237071592,
    "entry": 0.773545742,
-   "price": 0.752952,
-   "value": 8777.339968,
-   "pl": -240.066132,
-   "pct": -2.662
+   "price": 0.79433,
+   "value": 9259.693123,
+   "pl": 242.287023,
+   "pct": 2.6870000000000003
   }
  ],
- "trade_count": 116,
+ "trade_count": 117,
  "orders": [
+  {
+   "symbol": "BCH/USD",
+   "side": "buy",
+   "qty": 47.670982017,
+   "price": 187.257163118,
+   "t": "2026-12-19T05:40:14.105478962Z"
+  },
   {
    "symbol": "BAT/USD",
    "side": "sell",
@@ -305,13 +321,6 @@
    "qty": 6655.71982125,
    "price": 1.4275,
    "t": "2026-11-19T14:59:01.976506Z"
-  },
-  {
-   "symbol": "RENDER/USD",
-   "side": "buy",
-   "qty": 6670.394689568,
-   "price": 1.43484,
-   "t": "2026-11-19T14:58:14.796135Z"
   }
  ],
  "history": [],
@@ -435,6 +444,18 @@
   "realized": -5483.43
  },
  "log": [
+  {
+   "t": "2026-12-19T05:40:14+00:00",
+   "msg": "\ud83d\uded2 BOUGHT BCH/USD (~$9,102) - up 4.7% today at $187.1"
+  },
+  {
+   "t": "2026-12-19T05:40:13+00:00",
+   "msg": "Top movers: BCH/USD +4.7%, SOL/USD +4.2%, CRV/USD +3.9%, DOGE/USD +3.1%, ADA/USD +3.1%"
+  },
+  {
+   "t": "2026-12-19T05:40:11+00:00",
+   "msg": "\u2014 Account $91,017.07 (-0.22% today) | stock market closed"
+  },
   {
    "t": "2026-12-19T00:28:21+00:00",
    "msg": "No good movers right now. Waiting."
@@ -742,18 +763,6 @@
   {
    "t": "2026-12-09T23:44:18+00:00",
    "msg": "\u2014 Account $90,178.64 (+0.55% today) | stock market closed"
-  },
-  {
-   "t": "2026-12-09T22:40:53+00:00",
-   "msg": "Holding 5 trades (max 5). Watching them."
-  },
-  {
-   "t": "2026-12-09T22:40:52+00:00",
-   "msg": "\u2014 Account $89,891.83 (+0.23% today) | stock market closed"
-  },
-  {
-   "t": "2026-12-09T21:26:09+00:00",
-   "msg": "Holding 5 trades (max 5). Watching them."
   }
  ]
 }
