@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T19:30:31+00:00",
+ "updated": "2026-12-19T22:30:20+00:00",
  "mode": "PAPER",
  "settings": {
   "stop_loss": 5,
@@ -7,7 +7,7 @@
   "per_trade": 10,
   "max_trades": 5
  },
- "equity": 90809.04,
+ "equity": 90812.88,
  "last_equity": 91015.70632270952,
  "cash": 45412.68,
  "market_open": false,
@@ -25,10 +25,10 @@
    "symbol": "PAXGUSD",
    "qty": 2.391413683,
    "entry": 3758.7,
-   "price": 3654.6,
-   "value": 8739.660446,
-   "pl": -248.946164,
-   "pct": -2.77
+   "price": 3656.203,
+   "value": 8743.493882,
+   "pl": -245.112728,
+   "pct": -2.727
   },
   {
    "symbol": "TRUMPUSD",
@@ -445,6 +445,14 @@
  },
  "log": [
   {
+   "t": "2026-12-19T22:30:20+00:00",
+   "msg": "Holding 5 trades (max 5). Watching them."
+  },
+  {
+   "t": "2026-12-19T22:30:19+00:00",
+   "msg": "\u2014 Account $90,812.88 (-0.22% today) | stock market closed"
+  },
+  {
    "t": "2026-12-19T19:30:31+00:00",
    "msg": "Holding 5 trades (max 5). Watching them."
   },
@@ -755,14 +763,6 @@
   {
    "t": "2026-12-10T04:47:53+00:00",
    "msg": "Holding 5 trades (max 5). Watching them."
-  },
-  {
-   "t": "2026-12-10T04:47:52+00:00",
-   "msg": "\ud83d\udcb0 SOLD SUSHIUSD - take-profit (+13.2%), profit/loss $1,176.54"
-  },
-  {
-   "t": "2026-12-10T04:47:52+00:00",
-   "msg": "\u2014 Account $90,827.73 (+1.27% today) | stock market closed"
   }
  ]
 }
