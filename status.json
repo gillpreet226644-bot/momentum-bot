@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T17:49:09+00:00",
+ "updated": "2026-12-20T20:56:18+00:00",
  "mode": "PAPER",
  "settings": {
   "stop_loss": 5,
@@ -7,7 +7,7 @@
   "per_trade": 10,
   "max_trades": 5
  },
- "equity": 90883.84,
+ "equity": 90805.93,
  "last_equity": 91015.70632270952,
  "cash": 45412.68,
  "market_open": false,
@@ -16,19 +16,19 @@
    "symbol": "BCHUSD",
    "qty": 47.566105856,
    "entry": 187.257163118,
-   "price": 185.062,
-   "value": 8802.678682,
-   "pl": -104.415361,
-   "pct": -1.172
+   "price": 185.3,
+   "value": 8813.999415,
+   "pl": -93.094628,
+   "pct": -1.045
   },
   {
    "symbol": "PAXGUSD",
    "qty": 2.391413683,
    "entry": 3758.7,
-   "price": 3648.68,
-   "value": 8725.503277,
-   "pl": -263.103333,
-   "pct": -2.927
+   "price": 3611.37,
+   "value": 8636.279632,
+   "pl": -352.326978,
+   "pct": -3.92
   },
   {
    "symbol": "TRUMPUSD",
@@ -445,6 +445,14 @@
  },
  "log": [
   {
+   "t": "2026-12-20T20:56:18+00:00",
+   "msg": "Holding 5 trades (max 5). Watching them."
+  },
+  {
+   "t": "2026-12-20T20:56:18+00:00",
+   "msg": "\u2014 Account $90,805.93 (-0.23% today) | stock market closed"
+  },
+  {
    "t": "2026-12-20T17:49:09+00:00",
    "msg": "Holding 5 trades (max 5). Watching them."
   },
@@ -754,14 +762,6 @@
   },
   {
    "t": "2026-12-10T14:27:50+00:00",
-   "msg": "No good movers right now. Waiting."
-  },
-  {
-   "t": "2026-12-10T14:27:49+00:00",
-   "msg": "\u2014 Account $90,452.72 (+0.61% today) | stock market closed"
-  },
-  {
-   "t": "2026-12-10T12:24:11+00:00",
    "msg": "No good movers right now. Waiting."
   }
  ]
