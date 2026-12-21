@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T05:59:44+00:00",
+ "updated": "2026-12-21T14:56:48+00:00",
  "mode": "PAPER",
  "settings": {
   "stop_loss": 5,
@@ -7,41 +7,53 @@
   "per_trade": 10,
   "max_trades": 5
  },
- "equity": 90106.15,
+ "equity": 90028.12,
  "last_equity": 91015.70632270952,
- "cash": 45412.68,
- "market_open": false,
+ "cash": 53275.47,
+ "market_open": true,
  "positions": [
-  {
-   "symbol": "BCHUSD",
-   "qty": 47.566105856,
-   "entry": 187.257163118,
-   "price": 180.78,
-   "value": 8599.000617,
-   "pl": -308.093426,
-   "pct": -3.459
-  },
   {
    "symbol": "PAXGUSD",
    "qty": 2.391413683,
    "entry": 3758.7,
-   "price": 3654.2,
-   "value": 8738.70388,
-   "pl": -249.90273,
-   "pct": -2.78
+   "price": 3585.79,
+   "value": 8575.10727,
+   "pl": -413.49934,
+   "pct": -4.6
   },
   {
-   "symbol": "TRUMPUSD",
-   "qty": 11657.237071592,
-   "entry": 0.773545742,
-   "price": 0.743957,
-   "value": 8672.48312,
-   "pl": -344.92298,
-   "pct": -3.8249999999999997
+   "symbol": "RENDERUSD",
+   "qty": 8631.145491588,
+   "entry": 1.0136,
+   "price": 1.1,
+   "value": 9494.260041,
+   "pl": 745.730971,
+   "pct": 8.524
   }
  ],
- "trade_count": 117,
+ "trade_count": 120,
  "orders": [
+  {
+   "symbol": "RENDER/USD",
+   "side": "buy",
+   "qty": 8650.175878521,
+   "price": 1.0136,
+   "t": "2026-12-21T14:56:48.577013256Z"
+  },
+  {
+   "symbol": "TRUMP/USD",
+   "side": "sell",
+   "qty": 11657.237071592,
+   "price": 0.724083881,
+   "t": "2026-12-21T14:56:47.361824Z"
+  },
+  {
+   "symbol": "BCH/USD",
+   "side": "sell",
+   "qty": 47.566105856,
+   "price": 172.849041141,
+   "t": "2026-12-21T14:56:46.891683Z"
+  },
   {
    "symbol": "BCH/USD",
    "side": "buy",
@@ -300,31 +312,24 @@
    "qty": 9.0,
    "price": 348.27,
    "t": "2026-11-19T15:35:03.543366Z"
-  },
-  {
-   "symbol": "AAPL",
-   "side": "buy",
-   "qty": 9.0,
-   "price": 349.79,
-   "t": "2026-11-19T15:05:59.101033Z"
-  },
-  {
-   "symbol": "AAPL",
-   "side": "buy",
-   "qty": 4.0,
-   "price": 349.8,
-   "t": "2026-11-19T15:05:58.306061Z"
-  },
-  {
-   "symbol": "RENDER/USD",
-   "side": "sell",
-   "qty": 6655.71982125,
-   "price": 1.4275,
-   "t": "2026-11-19T14:59:01.976506Z"
   }
  ],
  "history": [],
  "closed": [
+  {
+   "symbol": "TRUMPUSD",
+   "pl": -533.71,
+   "pct": -5.92,
+   "reason": "stop-loss",
+   "t": "2026-12-21T14:56:47+00:00"
+  },
+  {
+   "symbol": "BCHUSD",
+   "pl": -647.72,
+   "pct": -7.27,
+   "reason": "stop-loss",
+   "t": "2026-12-21T14:56:46+00:00"
+  },
   {
    "symbol": "BATUSD",
    "pl": 1008.23,
@@ -439,11 +444,31 @@
   }
  ],
  "totals": {
-  "closed": 16,
+  "closed": 18,
   "wins": 3,
-  "realized": -5483.43
+  "realized": -6664.86
  },
  "log": [
+  {
+   "t": "2026-12-21T14:56:48+00:00",
+   "msg": "\ud83d\uded2 BOUGHT RENDER/USD (~$8,941) - up 4.2% today at $1.1"
+  },
+  {
+   "t": "2026-12-21T14:56:48+00:00",
+   "msg": "Top movers: RENDER/USD +4.2%"
+  },
+  {
+   "t": "2026-12-21T14:56:47+00:00",
+   "msg": "\ud83d\udcb0 SOLD TRUMPUSD - stop-loss (-5.9%), profit/loss $-533.71"
+  },
+  {
+   "t": "2026-12-21T14:56:46+00:00",
+   "msg": "\ud83d\udcb0 SOLD BCHUSD - stop-loss (-7.3%), profit/loss $-647.72"
+  },
+  {
+   "t": "2026-12-21T14:56:46+00:00",
+   "msg": "\u2014 Account $89,414.14 (-1.76% today) | stock market OPEN"
+  },
   {
    "t": "2026-12-21T05:59:44+00:00",
    "msg": "Holding 5 trades (max 5). Watching them."
@@ -743,26 +768,6 @@
   {
    "t": "2026-12-10T22:00:28+00:00",
    "msg": "\u2014 Account $90,050.73 (+0.16% today) | stock market closed"
-  },
-  {
-   "t": "2026-12-10T20:45:27+00:00",
-   "msg": "No good movers right now. Waiting."
-  },
-  {
-   "t": "2026-12-10T20:45:26+00:00",
-   "msg": "\u2014 Account $89,997.45 (+0.10% today) | stock market OPEN"
-  },
-  {
-   "t": "2026-12-10T19:15:29+00:00",
-   "msg": "No good movers right now. Waiting."
-  },
-  {
-   "t": "2026-12-10T19:15:28+00:00",
-   "msg": "\u2014 Account $90,121.25 (+0.24% today) | stock market OPEN"
-  },
-  {
-   "t": "2026-12-10T17:53:54+00:00",
-   "msg": "No good movers right now. Waiting."
   }
  ]
 }
