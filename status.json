@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T14:56:48+00:00",
+ "updated": "2026-12-21T22:29:33+00:00",
  "mode": "PAPER",
  "settings": {
   "stop_loss": 5,
@@ -7,19 +7,19 @@
   "per_trade": 10,
   "max_trades": 5
  },
- "equity": 90028.12,
+ "equity": 90009.03,
  "last_equity": 91015.70632270952,
  "cash": 53275.47,
- "market_open": true,
+ "market_open": false,
  "positions": [
   {
    "symbol": "PAXGUSD",
    "qty": 2.391413683,
    "entry": 3758.7,
-   "price": 3585.79,
-   "value": 8575.10727,
-   "pl": -413.49934,
-   "pct": -4.6
+   "price": 3577.81,
+   "value": 8556.023789,
+   "pl": -432.582821,
+   "pct": -4.813
   },
   {
    "symbol": "RENDERUSD",
@@ -38,7 +38,7 @@
    "side": "buy",
    "qty": 8650.175878521,
    "price": 1.0136,
-   "t": "2026-12-21T14:56:48.577013256Z"
+   "t": "2026-12-21T14:56:48.577013Z"
   },
   {
    "symbol": "TRUMP/USD",
@@ -450,6 +450,14 @@
  },
  "log": [
   {
+   "t": "2026-12-21T22:29:33+00:00",
+   "msg": "No good movers right now. Waiting."
+  },
+  {
+   "t": "2026-12-21T22:29:33+00:00",
+   "msg": "\u2014 Account $90,009.03 (-1.11% today) | stock market closed"
+  },
+  {
    "t": "2026-12-21T14:56:48+00:00",
    "msg": "\ud83d\uded2 BOUGHT RENDER/USD (~$8,941) - up 4.2% today at $1.1"
   },
@@ -760,14 +768,6 @@
   {
    "t": "2026-12-10T23:27:00+00:00",
    "msg": "\u2014 Account $90,048.60 (+0.16% today) | stock market closed"
-  },
-  {
-   "t": "2026-12-10T22:00:29+00:00",
-   "msg": "No good movers right now. Waiting."
-  },
-  {
-   "t": "2026-12-10T22:00:28+00:00",
-   "msg": "\u2014 Account $90,050.73 (+0.16% today) | stock market closed"
   }
  ]
 }
