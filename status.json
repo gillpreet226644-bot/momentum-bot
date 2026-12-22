@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T22:29:33+00:00",
+ "updated": "2026-12-22T03:29:20+00:00",
  "mode": "PAPER",
  "settings": {
   "stop_loss": 5,
@@ -7,19 +7,19 @@
   "per_trade": 10,
   "max_trades": 5
  },
- "equity": 90009.03,
+ "equity": 90017.05,
  "last_equity": 91015.70632270952,
- "cash": 53275.47,
+ "cash": 44273.77,
  "market_open": false,
  "positions": [
   {
    "symbol": "PAXGUSD",
    "qty": 2.391413683,
    "entry": 3758.7,
-   "price": 3577.81,
-   "value": 8556.023789,
-   "pl": -432.582821,
-   "pct": -4.813
+   "price": 3581.16,
+   "value": 8564.035025,
+   "pl": -424.571585,
+   "pct": -4.723
   },
   {
    "symbol": "RENDERUSD",
@@ -450,6 +450,18 @@
  },
  "log": [
   {
+   "t": "2026-12-22T03:29:20+00:00",
+   "msg": "\ud83d\uded2 BOUGHT WIF/USD (~$9,002) - up 7.6% today at $0.1152"
+  },
+  {
+   "t": "2026-12-22T03:29:20+00:00",
+   "msg": "Top movers: WIF/USD +7.6%, GRT/USD +5.4%, SUSHI/USD +4.0%, XTZ/USD +3.3%, BONK/USD +3.2%"
+  },
+  {
+   "t": "2026-12-22T03:29:18+00:00",
+   "msg": "\u2014 Account $90,017.05 (-1.10% today) | stock market closed"
+  },
+  {
    "t": "2026-12-21T22:29:33+00:00",
    "msg": "No good movers right now. Waiting."
   },
@@ -756,18 +768,6 @@
   {
    "t": "2026-12-11T12:16:46+00:00",
    "msg": "Top movers: BAT/USD +4.7%, RENDER/USD +3.7%"
-  },
-  {
-   "t": "2026-12-11T12:16:46+00:00",
-   "msg": "\u2014 Account $89,987.79 (+0.11% today) | stock market closed"
-  },
-  {
-   "t": "2026-12-10T23:27:01+00:00",
-   "msg": "No good movers right now. Waiting."
-  },
-  {
-   "t": "2026-12-10T23:27:00+00:00",
-   "msg": "\u2014 Account $90,048.60 (+0.16% today) | stock market closed"
   }
  ]
 }
