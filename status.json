@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T03:29:20+00:00",
+ "updated": "2026-12-22T10:43:16+00:00",
  "mode": "PAPER",
  "settings": {
   "stop_loss": 5,
@@ -7,8 +7,8 @@
   "per_trade": 10,
   "max_trades": 5
  },
- "equity": 90017.05,
- "last_equity": 91015.70632270952,
+ "equity": 90020.18,
+ "last_equity": 89742.72433344423,
  "cash": 44273.77,
  "market_open": false,
  "positions": [
@@ -16,10 +16,10 @@
    "symbol": "PAXGUSD",
    "qty": 2.391413683,
    "entry": 3758.7,
-   "price": 3581.16,
-   "value": 8564.035025,
-   "pl": -424.571585,
-   "pct": -4.723
+   "price": 3582.471,
+   "value": 8567.170168,
+   "pl": -421.436442,
+   "pct": -4.689
   },
   {
    "symbol": "RENDERUSD",
@@ -450,6 +450,14 @@
  },
  "log": [
   {
+   "t": "2026-12-22T10:43:16+00:00",
+   "msg": "Holding 5 trades (max 5). Watching them."
+  },
+  {
+   "t": "2026-12-22T10:43:16+00:00",
+   "msg": "\u2014 Account $90,020.18 (+0.31% today) | stock market closed"
+  },
+  {
    "t": "2026-12-22T03:29:20+00:00",
    "msg": "\ud83d\uded2 BOUGHT WIF/USD (~$9,002) - up 7.6% today at $0.1152"
   },
@@ -760,14 +768,6 @@
   {
    "t": "2026-12-12T05:58:58+00:00",
    "msg": "\u2014 Account $89,475.52 (-0.46% today) | stock market closed"
-  },
-  {
-   "t": "2026-12-11T12:16:46+00:00",
-   "msg": "\ud83d\uded2 BOUGHT BAT/USD (~$8,999) - up 4.7% today at $0.05792"
-  },
-  {
-   "t": "2026-12-11T12:16:46+00:00",
-   "msg": "Top movers: BAT/USD +4.7%, RENDER/USD +3.7%"
   }
  ]
 }
