@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T09:40:31+00:00",
+ "updated": "2026-12-23T16:53:08+00:00",
  "mode": "PAPER",
  "settings": {
   "stop_loss": 5,
@@ -7,19 +7,19 @@
   "per_trade": 10,
   "max_trades": 5
  },
- "equity": 89185.12,
+ "equity": 89215.75,
  "last_equity": 89137.06292512135,
  "cash": 44273.77,
- "market_open": false,
+ "market_open": true,
  "positions": [
   {
    "symbol": "PAXGUSD",
    "qty": 2.391413683,
    "entry": 3758.7,
-   "price": 3573.99,
-   "value": 8546.888589,
-   "pl": -441.718021,
-   "pct": -4.914000000000001
+   "price": 3586.8,
+   "value": 8577.522598,
+   "pl": -411.084012,
+   "pct": -4.573
   },
   {
    "symbol": "RENDERUSD",
@@ -450,6 +450,14 @@
  },
  "log": [
   {
+   "t": "2026-12-23T16:53:08+00:00",
+   "msg": "Holding 5 trades (max 5). Watching them."
+  },
+  {
+   "t": "2026-12-23T16:53:08+00:00",
+   "msg": "\u2014 Account $89,215.75 (+0.09% today) | stock market OPEN"
+  },
+  {
    "t": "2026-12-23T09:40:31+00:00",
    "msg": "Holding 5 trades (max 5). Watching them."
   },
@@ -760,14 +768,6 @@
   {
    "t": "2026-12-15T12:37:46+00:00",
    "msg": "\u2014 Account $89,457.08 (+0.84% today) | stock market closed"
-  },
-  {
-   "t": "2026-12-14T16:02:45+00:00",
-   "msg": "Holding 5 trades (max 5). Watching them."
-  },
-  {
-   "t": "2026-12-14T16:02:44+00:00",
-   "msg": "\u2014 Account $89,584.63 (+0.13% today) | stock market OPEN"
   }
  ]
 }
