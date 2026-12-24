@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T21:50:52+00:00",
+ "updated": "2026-12-24T02:11:23+00:00",
  "mode": "PAPER",
  "settings": {
   "stop_loss": 5,
@@ -7,7 +7,7 @@
   "per_trade": 10,
   "max_trades": 5
  },
- "equity": 89285.56,
+ "equity": 89297.66,
  "last_equity": 89137.06292512135,
  "cash": 44273.77,
  "market_open": false,
@@ -16,10 +16,10 @@
    "symbol": "PAXGUSD",
    "qty": 2.391413683,
    "entry": 3758.7,
-   "price": 3615.99,
-   "value": 8647.327964,
-   "pl": -341.278646,
-   "pct": -3.7969999999999997
+   "price": 3621.049,
+   "value": 8659.426125,
+   "pl": -329.180485,
+   "pct": -3.662
   },
   {
    "symbol": "RENDERUSD",
@@ -450,6 +450,14 @@
  },
  "log": [
   {
+   "t": "2026-12-24T02:11:23+00:00",
+   "msg": "Holding 5 trades (max 5). Watching them."
+  },
+  {
+   "t": "2026-12-24T02:11:23+00:00",
+   "msg": "\u2014 Account $89,297.66 (+0.18% today) | stock market closed"
+  },
+  {
    "t": "2026-12-23T21:50:52+00:00",
    "msg": "Holding 5 trades (max 5). Watching them."
   },
@@ -760,14 +768,6 @@
   {
    "t": "2026-12-16T06:08:08+00:00",
    "msg": "\u2014 Account $89,404.80 (+0.78% today) | stock market closed"
-  },
-  {
-   "t": "2026-12-15T12:37:48+00:00",
-   "msg": "\ud83d\uded2 BOUGHT YFI/USD (~$8,946) - up 8.9% today at $1,423"
-  },
-  {
-   "t": "2026-12-15T12:37:48+00:00",
-   "msg": "Top movers: YFI/USD +8.9%, ADA/USD +5.0%, SHIB/USD +4.0%, DOT/USD +3.4%, ONDO/USD +3.2%"
   }
  ]
 }
