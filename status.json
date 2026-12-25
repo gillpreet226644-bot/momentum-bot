@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T15:43:15+00:00",
+ "updated": "2026-12-25T20:56:06+00:00",
  "mode": "PAPER",
  "settings": {
   "stop_loss": 5,
@@ -7,7 +7,7 @@
   "per_trade": 10,
   "max_trades": 5
  },
- "equity": 89887.63,
+ "equity": 89873.04,
  "last_equity": 89783.12141094325,
  "cash": 44273.77,
  "market_open": false,
@@ -16,10 +16,10 @@
    "symbol": "PAXGUSD",
    "qty": 2.391413683,
    "entry": 3758.7,
-   "price": 3632.0,
-   "value": 8685.614497,
-   "pl": -302.992113,
-   "pct": -3.3709999999999996
+   "price": 3625.9,
+   "value": 8671.026873,
+   "pl": -317.579737,
+   "pct": -3.533
   },
   {
    "symbol": "RENDERUSD",
@@ -450,6 +450,14 @@
  },
  "log": [
   {
+   "t": "2026-12-25T20:56:06+00:00",
+   "msg": "Holding 5 trades (max 5). Watching them."
+  },
+  {
+   "t": "2026-12-25T20:56:05+00:00",
+   "msg": "\u2014 Account $89,873.04 (+0.10% today) | stock market closed"
+  },
+  {
    "t": "2026-12-25T15:43:15+00:00",
    "msg": "Holding 5 trades (max 5). Watching them."
   },
@@ -760,14 +768,6 @@
   {
    "t": "2026-12-17T20:58:40+00:00",
    "msg": "Holding 5 trades (max 5). Watching them."
-  },
-  {
-   "t": "2026-12-17T20:58:39+00:00",
-   "msg": "\ud83d\udcb0 SOLD YFIUSD - take-profit (+10.9%), profit/loss $969.74"
-  },
-  {
-   "t": "2026-12-17T20:58:39+00:00",
-   "msg": "\u2014 Account $91,154.93 (+2.21% today) | stock market OPEN"
   }
  ]
 }
