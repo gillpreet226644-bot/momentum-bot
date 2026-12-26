@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T01:01:59+00:00",
+ "updated": "2026-12-26T07:12:30+00:00",
  "mode": "PAPER",
  "settings": {
   "stop_loss": 5,
@@ -7,7 +7,7 @@
   "per_trade": 10,
   "max_trades": 5
  },
- "equity": 89807.76,
+ "equity": 89569.28,
  "last_equity": 89783.12141094325,
  "cash": 44273.77,
  "market_open": false,
@@ -16,19 +16,19 @@
    "symbol": "PAXGUSD",
    "qty": 2.391413683,
    "entry": 3758.7,
-   "price": 3598.6,
-   "value": 8605.74128,
-   "pl": -382.86533,
-   "pct": -4.259
+   "price": 3624.91,
+   "value": 8668.659374,
+   "pl": -319.947236,
+   "pct": -3.5589999999999997
   },
   {
    "symbol": "RENDERUSD",
    "qty": 8631.145491588,
    "entry": 1.0136,
-   "price": 1.07092,
-   "value": 9243.26633,
-   "pl": 494.73726,
-   "pct": 5.655
+   "price": 1.036,
+   "value": 8941.866729,
+   "pl": 193.337659,
+   "pct": 2.21
   }
  ],
  "trade_count": 120,
@@ -450,6 +450,14 @@
  },
  "log": [
   {
+   "t": "2026-12-26T07:12:30+00:00",
+   "msg": "Holding 5 trades (max 5). Watching them."
+  },
+  {
+   "t": "2026-12-26T07:12:30+00:00",
+   "msg": "\u2014 Account $89,569.28 (-0.24% today) | stock market closed"
+  },
+  {
    "t": "2026-12-26T01:01:59+00:00",
    "msg": "Holding 5 trades (max 5). Watching them."
   },
@@ -760,14 +768,6 @@
   {
    "t": "2026-12-18T05:49:21+00:00",
    "msg": "\u2014 Account $91,316.90 (+2.40% today) | stock market closed"
-  },
-  {
-   "t": "2026-12-18T00:25:32+00:00",
-   "msg": "\ud83d\uded2 BOUGHT TRUMP/USD (~$9,094) - up 6.6% today at $0.8095"
-  },
-  {
-   "t": "2026-12-18T00:25:32+00:00",
-   "msg": "Top movers: TRUMP/USD +6.6%, CRV/USD +4.0%"
   }
  ]
 }
