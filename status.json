@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T20:56:06+00:00",
+ "updated": "2026-12-26T01:01:59+00:00",
  "mode": "PAPER",
  "settings": {
   "stop_loss": 5,
@@ -7,7 +7,7 @@
   "per_trade": 10,
   "max_trades": 5
  },
- "equity": 89873.04,
+ "equity": 89807.76,
  "last_equity": 89783.12141094325,
  "cash": 44273.77,
  "market_open": false,
@@ -16,10 +16,10 @@
    "symbol": "PAXGUSD",
    "qty": 2.391413683,
    "entry": 3758.7,
-   "price": 3625.9,
-   "value": 8671.026873,
-   "pl": -317.579737,
-   "pct": -3.533
+   "price": 3598.6,
+   "value": 8605.74128,
+   "pl": -382.86533,
+   "pct": -4.259
   },
   {
    "symbol": "RENDERUSD",
@@ -450,6 +450,14 @@
  },
  "log": [
   {
+   "t": "2026-12-26T01:01:59+00:00",
+   "msg": "Holding 5 trades (max 5). Watching them."
+  },
+  {
+   "t": "2026-12-26T01:01:58+00:00",
+   "msg": "\u2014 Account $89,807.76 (+0.03% today) | stock market closed"
+  },
+  {
    "t": "2026-12-25T20:56:06+00:00",
    "msg": "Holding 5 trades (max 5). Watching them."
   },
@@ -760,14 +768,6 @@
   {
    "t": "2026-12-18T00:25:32+00:00",
    "msg": "Top movers: TRUMP/USD +6.6%, CRV/USD +4.0%"
-  },
-  {
-   "t": "2026-12-18T00:25:31+00:00",
-   "msg": "\u2014 Account $90,938.83 (+1.97% today) | stock market closed"
-  },
-  {
-   "t": "2026-12-17T20:58:40+00:00",
-   "msg": "Holding 5 trades (max 5). Watching them."
   }
  ]
 }
