@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T22:43:14+00:00",
+ "updated": "2026-12-27T01:59:31+00:00",
  "mode": "PAPER",
  "settings": {
   "stop_loss": 5,
@@ -7,7 +7,7 @@
   "per_trade": 10,
   "max_trades": 5
  },
- "equity": 89404.91,
+ "equity": 89410.38,
  "last_equity": 89783.12141094325,
  "cash": 44273.77,
  "market_open": false,
@@ -16,10 +16,10 @@
    "symbol": "PAXGUSD",
    "qty": 2.391413683,
    "entry": 3758.7,
-   "price": 3632.77,
-   "value": 8687.455885,
-   "pl": -301.150725,
-   "pct": -3.35
+   "price": 3635.06,
+   "value": 8692.932223,
+   "pl": -295.674387,
+   "pct": -3.289
   },
   {
    "symbol": "RENDERUSD",
@@ -450,6 +450,14 @@
  },
  "log": [
   {
+   "t": "2026-12-27T01:59:31+00:00",
+   "msg": "Holding 5 trades (max 5). Watching them."
+  },
+  {
+   "t": "2026-12-27T01:59:30+00:00",
+   "msg": "\u2014 Account $89,410.38 (-0.42% today) | stock market closed"
+  },
+  {
    "t": "2026-12-26T22:43:14+00:00",
    "msg": "Holding 5 trades (max 5). Watching them."
   },
@@ -760,14 +768,6 @@
   {
    "t": "2026-12-18T21:06:06+00:00",
    "msg": "Holding 5 trades (max 5). Watching them."
-  },
-  {
-   "t": "2026-12-18T21:06:05+00:00",
-   "msg": "\ud83d\udcb0 SOLD BATUSD - take-profit (+11.3%), profit/loss $1,008.23"
-  },
-  {
-   "t": "2026-12-18T21:06:05+00:00",
-   "msg": "\u2014 Account $90,773.14 (-0.49% today) | stock market closed"
   }
  ]
 }
