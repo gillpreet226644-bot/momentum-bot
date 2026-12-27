@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T08:41:43+00:00",
+ "updated": "2026-12-27T15:43:05+00:00",
  "mode": "PAPER",
  "settings": {
   "stop_loss": 5,
@@ -7,7 +7,7 @@
   "per_trade": 10,
   "max_trades": 5
  },
- "equity": 89385.23,
+ "equity": 89324.46,
  "last_equity": 89783.12141094325,
  "cash": 44273.77,
  "market_open": false,
@@ -16,10 +16,10 @@
    "symbol": "PAXGUSD",
    "qty": 2.391413683,
    "entry": 3758.7,
-   "price": 3634.57,
-   "value": 8691.76043,
-   "pl": -296.84618,
-   "pct": -3.302
+   "price": 3609.16,
+   "value": 8630.994608,
+   "pl": -357.612002,
+   "pct": -3.979
   },
   {
    "symbol": "RENDERUSD",
@@ -450,6 +450,14 @@
  },
  "log": [
   {
+   "t": "2026-12-27T15:43:05+00:00",
+   "msg": "Holding 5 trades (max 5). Watching them."
+  },
+  {
+   "t": "2026-12-27T15:43:05+00:00",
+   "msg": "\u2014 Account $89,324.46 (-0.51% today) | stock market closed"
+  },
+  {
    "t": "2026-12-27T08:41:43+00:00",
    "msg": "Holding 5 trades (max 5). Watching them."
   },
@@ -760,14 +768,6 @@
   {
    "t": "2026-12-19T05:40:13+00:00",
    "msg": "Top movers: BCH/USD +4.7%, SOL/USD +4.2%, CRV/USD +3.9%, DOGE/USD +3.1%, ADA/USD +3.1%"
-  },
-  {
-   "t": "2026-12-19T05:40:11+00:00",
-   "msg": "\u2014 Account $91,017.07 (-0.22% today) | stock market closed"
-  },
-  {
-   "t": "2026-12-19T00:28:21+00:00",
-   "msg": "No good movers right now. Waiting."
   }
  ]
 }
