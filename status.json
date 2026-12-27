@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T01:59:31+00:00",
+ "updated": "2026-12-27T08:41:43+00:00",
  "mode": "PAPER",
  "settings": {
   "stop_loss": 5,
@@ -7,7 +7,7 @@
   "per_trade": 10,
   "max_trades": 5
  },
- "equity": 89410.38,
+ "equity": 89385.23,
  "last_equity": 89783.12141094325,
  "cash": 44273.77,
  "market_open": false,
@@ -16,19 +16,19 @@
    "symbol": "PAXGUSD",
    "qty": 2.391413683,
    "entry": 3758.7,
-   "price": 3635.06,
-   "value": 8692.932223,
-   "pl": -295.674387,
-   "pct": -3.289
+   "price": 3634.57,
+   "value": 8691.76043,
+   "pl": -296.84618,
+   "pct": -3.302
   },
   {
    "symbol": "RENDERUSD",
    "qty": 8631.145491588,
    "entry": 1.0136,
-   "price": 1.014778325,
-   "value": 8758.699365,
-   "pl": 10.170295,
-   "pct": 0.116
+   "price": 1.012,
+   "value": 8734.719237,
+   "pl": -13.809833,
+   "pct": -0.158
   }
  ],
  "trade_count": 120,
@@ -450,6 +450,14 @@
  },
  "log": [
   {
+   "t": "2026-12-27T08:41:43+00:00",
+   "msg": "Holding 5 trades (max 5). Watching them."
+  },
+  {
+   "t": "2026-12-27T08:41:42+00:00",
+   "msg": "\u2014 Account $89,385.23 (-0.44% today) | stock market closed"
+  },
+  {
    "t": "2026-12-27T01:59:31+00:00",
    "msg": "Holding 5 trades (max 5). Watching them."
   },
@@ -760,14 +768,6 @@
   {
    "t": "2026-12-19T00:28:21+00:00",
    "msg": "No good movers right now. Waiting."
-  },
-  {
-   "t": "2026-12-19T00:28:21+00:00",
-   "msg": "\u2014 Account $90,434.47 (-0.86% today) | stock market closed"
-  },
-  {
-   "t": "2026-12-18T21:06:06+00:00",
-   "msg": "Holding 5 trades (max 5). Watching them."
   }
  ]
 }
