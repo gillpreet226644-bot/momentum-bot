@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T07:44:50+00:00",
+ "updated": "2026-12-29T16:00:23+00:00",
  "mode": "PAPER",
  "settings": {
   "stop_loss": 5,
@@ -7,10 +7,10 @@
   "per_trade": 10,
   "max_trades": 5
  },
- "equity": 89047.17,
- "last_equity": 89783.12141094325,
- "cash": 43872.49,
- "market_open": false,
+ "equity": 89217.88,
+ "last_equity": 88907.40444225007,
+ "cash": 43926.5,
+ "market_open": true,
  "positions": [
   {
    "symbol": "CRVUSD",
@@ -25,10 +25,10 @@
    "symbol": "RENDERUSD",
    "qty": 8631.145491588,
    "entry": 1.0136,
-   "price": 0.980079,
-   "value": 8459.204442,
-   "pl": -289.324628,
-   "pct": -3.3070000000000004
+   "price": 0.992788,
+   "value": 8568.89767,
+   "pl": -179.6314,
+   "pct": -2.053
   }
  ],
  "trade_count": 122,
@@ -38,7 +38,7 @@
    "side": "buy",
    "qty": 66807.785427346,
    "price": 0.132270972,
-   "t": "2026-12-29T07:44:50.936608826Z"
+   "t": "2026-12-29T07:44:50.936609Z"
   },
   {
    "symbol": "PAXG/USD",
@@ -457,6 +457,14 @@
  },
  "log": [
   {
+   "t": "2026-12-29T16:00:23+00:00",
+   "msg": "Holding 5 trades (max 5). Watching them."
+  },
+  {
+   "t": "2026-12-29T16:00:23+00:00",
+   "msg": "\u2014 Account $89,217.88 (+0.35% today) | stock market OPEN"
+  },
+  {
    "t": "2026-12-29T07:44:50+00:00",
    "msg": "\ud83d\uded2 BOUGHT CRV/USD (~$8,891) - up 3.3% today at $0.1355"
   },
@@ -767,14 +775,6 @@
   {
    "t": "2026-12-20T17:49:08+00:00",
    "msg": "\u2014 Account $90,883.84 (-0.14% today) | stock market closed"
-  },
-  {
-   "t": "2026-12-20T13:10:15+00:00",
-   "msg": "Holding 5 trades (max 5). Watching them."
-  },
-  {
-   "t": "2026-12-20T13:10:15+00:00",
-   "msg": "\u2014 Account $90,691.68 (-0.36% today) | stock market closed"
   }
  ]
 }
