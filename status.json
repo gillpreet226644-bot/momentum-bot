@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T16:24:12+00:00",
+ "updated": "2026-12-29T00:43:46+00:00",
  "mode": "PAPER",
  "settings": {
   "stop_loss": 5,
@@ -7,20 +7,11 @@
   "per_trade": 10,
   "max_trades": 5
  },
- "equity": 89005.81,
+ "equity": 88907.4,
  "last_equity": 89783.12141094325,
- "cash": 44273.77,
- "market_open": true,
+ "cash": 52763.22,
+ "market_open": false,
  "positions": [
-  {
-   "symbol": "PAXGUSD",
-   "qty": 2.391413683,
-   "entry": 3758.7,
-   "price": 3591.12,
-   "value": 8587.853505,
-   "pl": -400.753105,
-   "pct": -4.458
-  },
   {
    "symbol": "RENDERUSD",
    "qty": 8631.145491588,
@@ -31,8 +22,15 @@
    "pct": -3.3070000000000004
   }
  ],
- "trade_count": 120,
+ "trade_count": 121,
  "orders": [
+  {
+   "symbol": "PAXG/USD",
+   "side": "sell",
+   "qty": 2.391413683,
+   "price": 3557.8,
+   "t": "2026-12-29T00:43:45.70421865Z"
+  },
   {
    "symbol": "RENDER/USD",
    "side": "buy",
@@ -305,17 +303,17 @@
    "qty": 4.0,
    "price": 348.2475,
    "t": "2026-11-19T15:35:05.370672Z"
-  },
-  {
-   "symbol": "AAPL",
-   "side": "sell",
-   "qty": 9.0,
-   "price": 348.27,
-   "t": "2026-11-19T15:35:03.543366Z"
   }
  ],
  "history": [],
  "closed": [
+  {
+   "symbol": "PAXGUSD",
+   "pl": -480.51,
+   "pct": -5.35,
+   "reason": "stop-loss",
+   "t": "2026-12-29T00:43:45+00:00"
+  },
   {
    "symbol": "TRUMPUSD",
    "pl": -533.71,
@@ -444,11 +442,23 @@
   }
  ],
  "totals": {
-  "closed": 18,
+  "closed": 19,
   "wins": 3,
-  "realized": -6664.86
+  "realized": -7145.37
  },
  "log": [
+  {
+   "t": "2026-12-29T00:43:46+00:00",
+   "msg": "No good movers right now. Waiting."
+  },
+  {
+   "t": "2026-12-29T00:43:45+00:00",
+   "msg": "\ud83d\udcb0 SOLD PAXGUSD - stop-loss (-5.3%), profit/loss $-480.51"
+  },
+  {
+   "t": "2026-12-29T00:43:45+00:00",
+   "msg": "\u2014 Account $88,926.05 (-0.95% today) | stock market closed"
+  },
   {
    "t": "2026-12-28T16:24:12+00:00",
    "msg": "Holding 5 trades (max 5). Watching them."
@@ -756,18 +766,6 @@
   {
    "t": "2026-12-20T01:24:07+00:00",
    "msg": "Holding 5 trades (max 5). Watching them."
-  },
-  {
-   "t": "2026-12-20T01:24:07+00:00",
-   "msg": "\u2014 Account $90,776.85 (-0.26% today) | stock market closed"
-  },
-  {
-   "t": "2026-12-19T22:30:20+00:00",
-   "msg": "Holding 5 trades (max 5). Watching them."
-  },
-  {
-   "t": "2026-12-19T22:30:19+00:00",
-   "msg": "\u2014 Account $90,812.88 (-0.22% today) | stock market closed"
   }
  ]
 }
