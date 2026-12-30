@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T17:37:05+00:00",
+ "updated": "2026-12-30T22:58:09+00:00",
  "mode": "PAPER",
  "settings": {
   "stop_loss": 5,
@@ -10,7 +10,7 @@
  "equity": 89366.44,
  "last_equity": 88837.76123694194,
  "cash": 43926.5,
- "market_open": true,
+ "market_open": false,
  "positions": [
   {
    "symbol": "CRVUSD",
@@ -457,6 +457,14 @@
  },
  "log": [
   {
+   "t": "2026-12-30T22:58:09+00:00",
+   "msg": "Holding 5 trades (max 5). Watching them."
+  },
+  {
+   "t": "2026-12-30T22:58:08+00:00",
+   "msg": "\u2014 Account $89,366.44 (+0.60% today) | stock market closed"
+  },
+  {
    "t": "2026-12-30T17:37:05+00:00",
    "msg": "Holding 5 trades (max 5). Watching them."
   },
@@ -767,14 +775,6 @@
   {
    "t": "2026-12-21T14:56:47+00:00",
    "msg": "\ud83d\udcb0 SOLD TRUMPUSD - stop-loss (-5.9%), profit/loss $-533.71"
-  },
-  {
-   "t": "2026-12-21T14:56:46+00:00",
-   "msg": "\ud83d\udcb0 SOLD BCHUSD - stop-loss (-7.3%), profit/loss $-647.72"
-  },
-  {
-   "t": "2026-12-21T14:56:46+00:00",
-   "msg": "\u2014 Account $89,414.14 (-1.76% today) | stock market OPEN"
   }
  ]
 }
