@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T07:28:06+00:00",
+ "updated": "2027-01-01T15:59:46+00:00",
  "mode": "PAPER",
  "settings": {
   "stop_loss": 5,
@@ -7,8 +7,8 @@
   "per_trade": 10,
   "max_trades": 5
  },
- "equity": 88549.53,
- "last_equity": 88986.32051314315,
+ "equity": 88713.91,
+ "last_equity": 88549.53237630175,
  "cash": 43926.5,
  "market_open": false,
  "positions": [
@@ -16,19 +16,19 @@
    "symbol": "CRVUSD",
    "qty": 66687.594874744,
    "entry": 0.13227376,
-   "price": 0.12637,
-   "value": 8427.311364,
-   "pl": -393.707555,
-   "pct": -4.463
+   "price": 0.1269,
+   "value": 8462.65579,
+   "pl": -358.363129,
+   "pct": -4.063
   },
   {
    "symbol": "RENDERUSD",
    "qty": 8631.145491588,
    "entry": 1.0136,
-   "price": 0.98605,
-   "value": 8510.741012,
-   "pl": -237.788058,
-   "pct": -2.718
+   "price": 1.001,
+   "value": 8639.776637,
+   "pl": -108.752433,
+   "pct": -1.243
   }
  ],
  "trade_count": 122,
@@ -457,6 +457,14 @@
  },
  "log": [
   {
+   "t": "2027-01-01T15:59:46+00:00",
+   "msg": "Holding 5 trades (max 5). Watching them."
+  },
+  {
+   "t": "2027-01-01T15:59:46+00:00",
+   "msg": "\u2014 Account $88,713.91 (+0.19% today) | stock market closed"
+  },
+  {
    "t": "2027-01-01T07:28:06+00:00",
    "msg": "Holding 5 trades (max 5). Watching them."
   },
@@ -767,14 +775,6 @@
   {
    "t": "2026-12-22T22:31:23+00:00",
    "msg": "\u2014 Account $90,082.62 (+0.38% today) | stock market closed"
-  },
-  {
-   "t": "2026-12-22T17:43:40+00:00",
-   "msg": "Holding 5 trades (max 5). Watching them."
-  },
-  {
-   "t": "2026-12-22T17:43:40+00:00",
-   "msg": "\u2014 Account $90,031.56 (+0.32% today) | stock market OPEN"
   }
  ]
 }
