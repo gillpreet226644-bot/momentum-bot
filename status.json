@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T02:43:00+00:00",
+ "updated": "2027-01-02T09:39:32+00:00",
  "mode": "PAPER",
  "settings": {
   "stop_loss": 5,
@@ -7,18 +7,18 @@
   "per_trade": 10,
   "max_trades": 5
  },
- "equity": 89064.0,
+ "equity": 88416.15,
  "last_equity": 88549.53237630175,
- "cash": 43270.32,
+ "cash": 48098.56,
  "market_open": false,
  "positions": [
   {
    "symbol": "BATUSD",
-   "qty": 141026.301872075,
+   "qty": 60337.996872075,
    "entry": 0.061848698,
    "price": 0.06911,
-   "value": 9746.327722,
-   "pl": 1024.034567,
+   "value": 4169.958964,
+   "pl": 438.132418,
    "pct": 11.74
   },
   {
@@ -38,14 +38,14 @@
    "side": "buy",
    "qty": 141308.363345338,
    "price": 0.06184857,
-   "t": "2027-01-02T02:43:00.348050519Z"
+   "t": "2027-01-02T02:43:00.348051Z"
   },
   {
    "symbol": "RENDER/USD",
    "side": "sell",
    "qty": 8631.145491588,
    "price": 0.9489,
-   "t": "2027-01-02T02:42:59.218488084Z"
+   "t": "2027-01-02T02:42:59.218488Z"
   },
   {
    "symbol": "CRV/USD",
@@ -317,6 +317,13 @@
  "history": [],
  "closed": [
   {
+   "symbol": "BATUSD",
+   "pl": 1024.03,
+   "pct": 11.74,
+   "reason": "take-profit",
+   "t": "2027-01-02T09:39:31+00:00"
+  },
+  {
    "symbol": "RENDERUSD",
    "pl": -540.31,
    "pct": -6.18,
@@ -458,11 +465,23 @@
   }
  ],
  "totals": {
-  "closed": 20,
-  "wins": 3,
-  "realized": -7685.68
+  "closed": 21,
+  "wins": 4,
+  "realized": -6661.65
  },
  "log": [
+  {
+   "t": "2027-01-02T09:39:32+00:00",
+   "msg": "Holding 5 trades (max 5). Watching them."
+  },
+  {
+   "t": "2027-01-02T09:39:31+00:00",
+   "msg": "\ud83d\udcb0 SOLD BATUSD - take-profit (+11.7%), profit/loss $1,024.03"
+  },
+  {
+   "t": "2027-01-02T09:39:31+00:00",
+   "msg": "\u2014 Account $89,252.80 (+0.79% today) | stock market closed"
+  },
   {
    "t": "2027-01-02T02:43:00+00:00",
    "msg": "\ud83d\uded2 BOUGHT BAT/USD (~$8,828) - up 12.0% today at $0.06911"
@@ -770,18 +789,6 @@
   {
    "t": "2026-12-23T21:50:52+00:00",
    "msg": "Holding 5 trades (max 5). Watching them."
-  },
-  {
-   "t": "2026-12-23T21:50:52+00:00",
-   "msg": "\u2014 Account $89,285.56 (+0.17% today) | stock market closed"
-  },
-  {
-   "t": "2026-12-23T16:53:08+00:00",
-   "msg": "Holding 5 trades (max 5). Watching them."
-  },
-  {
-   "t": "2026-12-23T16:53:08+00:00",
-   "msg": "\u2014 Account $89,215.75 (+0.09% today) | stock market OPEN"
   }
  ]
 }
